@@ -107,7 +107,20 @@
       "topic": "Explain like a beginner plus example plus quiz learning prompt",
       "hook": "Koi topic samajh nahi aa raha?",
       "style": "kinetic",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 85,
+          "views": 118,
+          "likes": 3,
+          "comments": 0,
+          "saved": 2,
+          "shares": 1,
+          "total_interactions": 6,
+          "ig_reels_avg_watch_time": 4177,
+          "fetched_at": "2026-11-30T00:35:07.256313+00:00",
+          "age_hours": 32.4
+        }
+      }
     },
     "2026-11-28_carousel_linkedin-headline-for-students-and-fresh": {
       "media_id": "18162942412513299",
@@ -118,8 +131,44 @@
       "topic": "LinkedIn headline for students and freshers",
       "hook": "LinkedIn headline: Galat vs Sahi",
       "style": "carousel",
+      "snapshots": {
+        "24h": {
+          "reach": 1,
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "fetched_at": "2026-11-30T00:35:07.256313+00:00",
+          "age_hours": 32.4
+        }
+      }
+    },
+    "2026-11-29_reel_napkin-ai-turns-text-into-diagrams-and-v": {
+      "media_id": "18175018606471059",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/DgVOwYYuBm6/",
+      "published_at": "2026-11-29T16:13:05.730642+00:00",
+      "series": "Pandit ji ka Tool",
+      "topic": "Napkin AI turns text into diagrams and visuals",
+      "hook": "Notes ko diagram mein badalna hai?",
+      "style": "tool_demo",
+      "snapshots": {}
+    },
+    "2026-11-29_carousel_backward-study-plan-from-exam-date-promp": {
+      "media_id": "17962610943277894",
+      "type": "carousel",
+      "permalink": "https://www.instagram.com/p/DgVO6BlDWX9/",
+      "published_at": "2026-11-29T16:13:59.484308+00:00",
+      "series": "Prompt of the Day",
+      "topic": "Backward study plan from exam date prompt",
+      "hook": "Exam date se ulta plan banao",
+      "style": "carousel",
       "snapshots": {}
     }
   },
-  "updated_at": "2026-11-28T23:50:34.643445+00:00"
+  "updated_at": "2026-11-30T00:35:07.256313+00:00"
 }
