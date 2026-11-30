@@ -28,6 +28,9 @@ def render(spec: dict, out_dir: Path, keep_png: bool = False) -> list:
     # Rule: every carousel ends with the CTA slide. Add one if missing.
     if slides[-1]["type"] != "cta":
         slides = slides + [{"type": "cta"}]
+    # Keyword CTA ("Comment INTRO"): shown on the last slide; the DM bot sends the reward.
+    if spec.get("cta"):
+        slides = slides[:-1] + [{**slides[-1], "cta": spec["cta"]}]
     if not 2 <= len(slides) <= 10:
         raise ValueError(f"Instagram allows 2-10 carousel items, got {len(slides)}")
 

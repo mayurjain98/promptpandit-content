@@ -1,0 +1,116 @@
+{
+  "_about": "Free rewards sent by DM when someone comments a keyword. Edit here, then run: .venv/bin/python scripts/build_rewards.py  (writes docs/, served by GitHub Pages). All content is original. No made-up stats.",
+  "rewards": [
+    {
+      "keyword": "INTRO",
+      "slug": "intro",
+      "title": "10 best 'Tell me about yourself' answers",
+      "subtitle": "Interview ka pehla sawaal, 10 ready templates. Apni details daalo aur practice karo.",
+      "dm": "Ye lo tumhare 10 best intro answers 👇\n{url}\n\nApni details bhar ke 3 baar bol ke practice karna. All the best! 🙏\n– Prompt Pandit",
+      "public_reply": "DM check karo, bhej diya ✅",
+      "sections": [
+        {"h": "Pehle structure samjho", "list": [
+          "*Present*: abhi kya kar rahe ho (degree, role, ya current kaam).",
+          "*Past*: 1-2 cheezein jo is job se match karti hain (project, internship, achievement).",
+          "*Future*: ye role kyun chahiye, aur tum company ke liye kya karoge.",
+          "60-90 seconds rakho. Resume line-by-line mat padho. Ek specific example zaroor do."
+        ]},
+        {"h": "1. Engineering fresher (tech role)", "text": "Hi, I'm [Name]. I recently completed my B.Tech in [branch] from [college]. During college I built [project], where I used [skill/tech] to [what it did]. That project taught me how to [learning]. I've also practised [DSA / web development / data analysis] regularly. I'm applying for this [role] because I want to work on [type of product], and I'm keen to learn from a team like yours while contributing from day one."},
+        {"h": "2. Non-tech fresher (sales / operations)", "text": "Hi, I'm [Name]. I've just finished my [degree] from [college]. In college I [led an event / managed a club / did a part-time job], where I handled [people / planning / targets]. That's where I found I enjoy [talking to people / organising work / solving problems]. I'm applying for this [role] because it lets me use those strengths, and I want to grow in [sales / operations] with a company like [Company]."},
+        {"h": "3. Commerce / finance fresher", "text": "Hi, I'm [Name], a [B.Com / BBA / M.Com] graduate from [college]. I'm comfortable with [Excel / Tally / accounting basics / financial analysis], and during [internship / project] I worked on [task]. I like working with numbers and making sure details are right. I'm applying for this [role] because I want to build a career in [finance / accounts / banking], and I'd like to start it at [Company]."},
+        {"h": "4. Fresher with an internship", "text": "Hi, I'm [Name]. I completed my [degree] from [college], and I did a [duration] internship at [company] as a [role]. There I [specific task], which helped [result in simple words]. It showed me how real teams work and what I'm good at. Now I'm looking for a full-time [role] where I can build on that, and this position at [Company] fits that well."},
+        {"h": "5. 1-3 years' experience, same role", "text": "Hi, I'm [Name]. I've been working as a [role] at [company] for [X years]. My main work is [responsibility], and one thing I'm proud of is [achievement, in plain words]. Over time I've become strong at [skill 1] and [skill 2]. I'm now looking for a role with [more ownership / bigger scale / a new domain], and that's why this opportunity at [Company] excites me."},
+        {"h": "6. Career switcher", "text": "Hi, I'm [Name]. I started my career in [old field] as a [old role], where I learned [transferable skill, e.g. client handling]. Over the last [time] I've been moving into [new field]: I completed [course / certification] and built [project]. My background in [old field] helps me [advantage in the new role]. I'm applying here because I want to grow fully in [new field]."},
+        {"h": "7. Career gap (exam preparation)", "text": "Hi, I'm [Name]. After my [degree], I spent [time] preparing for [exam]. It taught me discipline, long-hours focus and how to plan my own study. I've now decided to move into [field], and during this time I also [learned a skill / did a course / freelanced]. I'm applying for this [role] because I want to put that discipline into a stable career, and I'm ready to start right away."},
+        {"h": "8. Campus placement (30-second version)", "text": "Hi, I'm [Name], a final-year [branch] student at [college]. My strongest skills are [skill 1] and [skill 2], and my best work is [project], where I [what you did]. I'm excited about [Company] because of [one real reason]. I'm a quick learner and I'd love to start my career here."},
+        {"h": "9. Simple English version (if English isn't your comfort zone)", "text": "Hello, my name is [Name]. I am from [city]. I completed my [degree] from [college]. I know [skill 1] and [skill 2]. In my [project / internship], I [did this work]. I am a hard-working person and I learn new things fast. I want this job because [simple reason]. Thank you."},
+        {"h": "10. Phone / video interview version", "text": "Thank you for the call. I'm [Name], and I'm currently [studying / working as] [detail]. In short, my strengths are [skill 1] and [skill 2], and the best example is [project / achievement]. I applied for this [role] because [reason]. I'm happy to share more about any part of my background."},
+        {"h": "Bonus: apna personal intro banwao (AI prompt)", "prompt": "Act as an interview coach. Write a 60-90 second answer to 'Tell me about yourself' for this job: [paste job description]. My background: [degree, college, skills, projects, internships, experience]. Use the Present-Past-Future structure, simple spoken English, and one specific example. Then give me 3 follow-up questions the interviewer may ask, with short answers."}
+      ]
+    },
+    {
+      "keyword": "SSC",
+      "slug": "ssc",
+      "title": "SSC prep: AI prompt pack",
+      "subtitle": "ChatGPT / Gemini ke liye copy-paste prompts. [ ] waali jagah apni details bharo.",
+      "dm": "Ye lo tumhara SSC AI prompt pack 👇\n{url}\n\nAI galti kar sakta hai, answers hamesha book ya official source se check karna. All the best! 🙏",
+      "public_reply": "SSC pack DM kar diya ✅",
+      "sections": [
+        {"h": "Dhyan rakho", "list": ["AI ke answers galat bhi ho sakte hain. Facts, dates aur current affairs hamesha standard books ya official sources se verify karo.", "Exam pattern aur dates sirf official SSC website (ssc.gov.in) se lo."]},
+        {"h": "1. Exam date se study plan", "prompt": "I'm preparing for [SSC exam name]. My exam is on [date] and today is [date]. I can study [X] hours a day. My weak subjects: [list]. My strong subjects: [list]. Make a week-by-week plan that covers Quantitative Aptitude, Reasoning, English and General Awareness, with revision days and one full mock test every week. Show it as a table."},
+        {"h": "2. Topic samjhao (shortcut ke saath)", "prompt": "Explain [topic, e.g. Time and Work] for SSC level in simple Hinglish. First the basic concept, then 2 solved examples step by step, then any shortcut method and when NOT to use it. End with 5 practice questions of increasing difficulty, with answers at the bottom."},
+        {"h": "3. Practice MCQs", "prompt": "Give me 10 SSC-level MCQs on [topic] with 4 options each. Don't show answers yet. After I reply with my answers, check them, explain each mistake, and tell me which sub-topic I should revise."},
+        {"h": "4. Mistake analysis after a mock", "prompt": "Here are the questions I got wrong in my mock test: [paste questions or topics + my answer + correct answer]. Group my mistakes by type (concept gap, calculation error, silly mistake, time pressure). Then give me a 3-day plan to fix the top 2 problems."},
+        {"h": "5. English: vocab and grammar drill", "prompt": "Give me 15 words commonly useful for competitive exam English (synonyms, antonyms, one-word substitution). For each: meaning in simple English and Hindi, one example sentence. Then quiz me on them in mixed order."},
+        {"h": "6. Revision notes", "prompt": "Turn these notes into a one-page revision sheet with headings, bullet points and key formulas/facts in bold: [paste notes]. Add 5 quick recall questions at the end."}
+      ]
+    },
+    {
+      "keyword": "BANK",
+      "slug": "bank",
+      "title": "Bank exam prep: AI prompt pack",
+      "subtitle": "IBPS / SBI / RBI-style prep ke liye copy-paste prompts. [ ] waali jagah apni details bharo.",
+      "dm": "Ye lo tumhara Bank exam AI prompt pack 👇\n{url}\n\nAI galti kar sakta hai, answers hamesha verify karna. All the best! 🙏",
+      "public_reply": "Bank pack DM kar diya ✅",
+      "sections": [
+        {"h": "Dhyan rakho", "list": ["AI ke answers galat bhi ho sakte hain, aur current affairs purane ho sakte hain. Hamesha trusted source se verify karo.", "Exam pattern aur dates sirf official notification se lo."]},
+        {"h": "1. Prelims + mains study plan", "prompt": "I'm preparing for [bank exam name]. Prelims on [date], today is [date], I can study [X] hours a day. Weak areas: [list]. Make a week-by-week plan for Quantitative Aptitude, Reasoning and English, plus a separate daily slot for General/Banking Awareness. Include sectional mocks and full mocks. Show it as a table."},
+        {"h": "2. Puzzles and seating arrangement", "prompt": "Give me one [linear / circular / floor] seating arrangement puzzle at bank-prelims level. Let me try first. When I say 'solution', solve it step by step and show the table, and explain the trick for where to start."},
+        {"h": "3. Data interpretation drill", "prompt": "Create a data interpretation set (a table or described bar chart) with 5 questions at bank-exam level. After I answer, explain each solution with the fastest calculation method (approximation, percentages, ratios)."},
+        {"h": "4. Banking awareness explainer", "prompt": "Explain [banking term, e.g. repo rate / NPA / CRR] in simple Hinglish with a real-life example. Then give 3 MCQs on it. Remind me to verify the latest figures on the official RBI website."},
+        {"h": "5. Interview practice", "prompt": "Act as a bank interview panel. Ask me 10 questions one by one: about myself, why banking, my graduation subject, and basic banking awareness. After each answer, give feedback on content and confidence, and a better sample answer."},
+        {"h": "6. Mock test analysis", "prompt": "My mock scores: Quant [x/y], Reasoning [x/y], English [x/y], time left/over [details]. Suggest an attempt strategy (section order, time per section, which question types to skip) and a 1-week plan to improve my weakest section."}
+      ]
+    },
+    {
+      "keyword": "UPSC",
+      "slug": "upsc",
+      "title": "UPSC prep: AI prompt pack",
+      "subtitle": "Prelims + mains practice ke liye copy-paste prompts. [ ] waali jagah apni details bharo.",
+      "dm": "Ye lo tumhara UPSC AI prompt pack 👇\n{url}\n\nAI ko sirf practice partner banao, facts hamesha NCERT / standard books se verify karna. All the best! 🙏",
+      "public_reply": "UPSC pack DM kar diya ✅",
+      "sections": [
+        {"h": "Dhyan rakho", "list": ["AI facts galat ya purane de sakta hai. Har fact NCERT, standard books ya official sources (upsc.gov.in, PIB) se verify karo.", "AI se answer copy mat karo. Practice aur feedback ke liye use karo."]},
+        {"h": "1. Long-term study plan", "prompt": "I'm preparing for UPSC CSE [year]. I have [X] months and can study [Y] hours a day. I'm [working / full-time]. My optional: [subject]. Make a month-by-month plan covering GS (prelims + mains), CSAT, optional and answer-writing practice, with revision cycles and mock tests. Show it as a table."},
+        {"h": "2. NCERT chapter to notes", "prompt": "Make concise revision notes from this NCERT chapter text: [paste]. Use headings and bullets, keep important terms in bold, and end with 5 prelims-style MCQs and 1 mains-style question based on the chapter."},
+        {"h": "3. Mains answer-writing feedback", "prompt": "Here is my answer to the mains question '[question]' ([word limit] words): [paste answer]. Review it like a UPSC evaluator: structure (intro-body-conclusion), coverage of dimensions, examples, and language. Give a score out of 10 with reasons, then show a better structure (not a full answer)."},
+        {"h": "4. Topic from multiple angles", "prompt": "For the topic [topic], list the dimensions to cover in a mains answer: social, economic, political, environmental, ethical, and constitutional where relevant. For each, give 1-2 points. Mark anything that needs a fact or figure as [verify]."},
+        {"h": "5. Prelims elimination practice", "prompt": "Give me 5 UPSC prelims-style statement-based questions on [topic]. After I answer, explain how to eliminate options using the statements, and which words (like 'only', 'all', 'always') are clues."},
+        {"h": "6. Interview (personality test) practice", "prompt": "Act as a UPSC interview board. My DAF details: [home state, education, hobbies, work experience]. Ask me 10 questions one by one based on these. After each answer, give feedback on balance, honesty and clarity."}
+      ]
+    },
+    {
+      "keyword": "CAT",
+      "slug": "cat",
+      "title": "CAT / MBA prep: AI prompt pack",
+      "subtitle": "VARC, DILR, QA aur interview prep ke liye copy-paste prompts.",
+      "dm": "Ye lo tumhara CAT / MBA AI prompt pack 👇\n{url}\n\nAI galti kar sakta hai, solutions verify karna. All the best! 🙏",
+      "public_reply": "CAT pack DM kar diya ✅",
+      "sections": [
+        {"h": "Dhyan rakho", "list": ["AI ke solutions galat ho sakte hain, especially tricky DILR sets. Har step khud check karo.", "Exam pattern aur dates sirf official CAT website se lo."]},
+        {"h": "1. Section-wise plan", "prompt": "I'm preparing for CAT [year]. Exam on [date], today is [date], [X] hours a day. My mock percentiles: VARC [x], DILR [y], QA [z]. Make a week-by-week plan with focus on my weakest section, daily RC practice, DILR sets, and one full mock plus analysis every week."},
+        {"h": "2. RC practice", "prompt": "Give me a 450-word reading comprehension passage on [topic: economics / philosophy / science] at CAT level, with 4 questions (main idea, inference, tone, detail). Don't show answers. After I answer, explain why each wrong option is wrong."},
+        {"h": "3. DILR set", "prompt": "Create one CAT-level DILR set ([type: arrangement / games and tournaments / data table]) with 4 questions. Let me try it in 12 minutes. When I say 'solution', explain where to start and how to set up the grid."},
+        {"h": "4. Quant concept + shortcuts", "prompt": "Explain [QA topic] for CAT: core concept, 2 solved examples, common traps, and when to use options/approximation instead of solving fully. End with 5 practice questions with answers hidden at the bottom."},
+        {"h": "5. Mock analysis", "prompt": "Here's my mock data: [section-wise attempts, accuracy, time spent, questions I left]. Find patterns: am I losing marks on accuracy or selection? Suggest a better question-selection strategy for each section."},
+        {"h": "6. MBA interview: 'Why MBA?'", "prompt": "Act as a B-school interview panel. My profile: [education, work experience, achievements, goals]. Ask me 'Why MBA?', 'Why now?' and 'Where do you see yourself in 5 years?' one by one. After each answer, point out vague parts and help me make it specific and honest."}
+      ]
+    },
+    {
+      "keyword": "PLACEMENT",
+      "slug": "placement",
+      "title": "Placement prep: AI prompt pack",
+      "subtitle": "Resume, aptitude, coding round aur HR interview ke liye copy-paste prompts.",
+      "dm": "Ye lo tumhara Placement AI prompt pack 👇\n{url}\n\nResume mein sirf sach likhna, AI sirf wording better karta hai. All the best! 🙏",
+      "public_reply": "Placement pack DM kar diya ✅",
+      "sections": [
+        {"h": "1. Resume bullets better banao", "prompt": "Rewrite these resume points for a [role] fresher resume. Start each with a strong action verb, show what I did and the result, keep each under 2 lines. Don't invent numbers; where a number would help, write [add number]. My points: [paste]."},
+        {"h": "2. Aptitude daily drill", "prompt": "Give me 10 placement-level aptitude questions: 4 quant, 3 logical reasoning, 3 verbal. Don't show answers. After I reply, check my answers, explain mistakes, and tell me which topic to practise next."},
+        {"h": "3. Coding round: explain my approach", "prompt": "Here's a coding problem: [paste]. Don't give me the code. First give a hint. If I ask again, explain the approach step by step. Then review my code: [paste], and tell me the time and space complexity and any edge cases I missed."},
+        {"h": "4. Project explanation", "prompt": "Help me explain my project in an interview in under 2 minutes. Project details: [what it does, tech used, my role, challenges]. Give me a clear spoken explanation, then 5 technical questions an interviewer may ask about it, with short answers."},
+        {"h": "5. HR round practice", "prompt": "Act as an HR interviewer for a [role] at [company type]. Ask me 8 common HR questions one by one (strengths, weaknesses, why this company, relocation, a challenge I faced). After each answer, give feedback and a better sample answer that stays true to what I said."},
+        {"h": "6. Company research in 10 minutes", "prompt": "I have an interview with [company] for [role]. Tell me what questions I should research about the company (products, customers, recent work), and give me 3 smart questions I can ask the interviewer at the end. Remind me to confirm facts on the company's official website."}
+      ]
+    }
+  ]
+}

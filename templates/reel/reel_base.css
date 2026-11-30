@@ -27,3 +27,14 @@ body { width: 1080px; height: 1920px; overflow: hidden; }
 .outro img { width: 820px; border-radius: 36px; border: 1px solid rgba(255,255,255,.09); box-shadow: var(--shadow), 0 0 80px rgba(198,255,0,.14); }
 .outro .pill { font-size: 46px; padding: 26px 54px; }
 .outro p { font: 600 40px "Poppins"; color: var(--muted); }
+
+/* Keyword CTA outro ("Comment INTRO"). */
+.kw-outro { gap: 46px; padding: 0 70px; text-align: center; }
+.kw-label { font: 700 64px "Poppins"; color: #fff; }
+.kw-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; }
+.kw-list b { font: 700 150px/1 "Poppins"; letter-spacing: 4px; padding: 34px 60px; border-radius: 40px; color: #0b0b0b;
+  background: linear-gradient(180deg, var(--lime-top), var(--lime-mid) 55%, var(--lime-bottom));
+  box-shadow: 0 24px 60px rgba(0,0,0,.6), 0 0 90px rgba(198,255,0,.35), inset 0 3px 0 rgba(255,255,255,.55); }
+.kw-list.many b { font-size: 78px; padding: 24px 40px; border-radius: 28px; }
+.kw-reward { font: 700 56px/1.3 "Poppins" !important; color: #fff !important; margin: 0; }
+.kw-reward small { font: 600 42px "Poppins"; color: var(--muted); }

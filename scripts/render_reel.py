@@ -173,6 +173,8 @@ def render(spec: dict, out_mp4: Path, lufs: float = None):
         durs = tts_batch([sc.get("voice_tts") or sc["voice"] for sc in spec["scenes"]], clips)
 
         # 2. Timeline + voice track
+        if spec.get("cta"):   # keyword card needs a moment longer to read
+            cfg = {**cfg, "outro": cfg["outro"] + 1.0}
         tl = make_timeline(durs, cfg)
         voice = tmp / "voice.wav"
         build_voice_track(clips, [s["start"] for s in tl["scenes"]], tl["total"], voice)

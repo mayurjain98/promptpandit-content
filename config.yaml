@@ -43,3 +43,7 @@ tts:
   lang: hi
   speed: 1.35             # 1.0 = normal; higher = faster
   piper_model: models/piper/en_US-lessac-medium.onnx   # fallback only
+
+# Comment-to-DM rewards (content/rewards/rewards.json -> docs/ on GitHub Pages)
+rewards:
+  base_url: https://mayurjain98.github.io/promptpandit-content

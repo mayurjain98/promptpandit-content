@@ -67,6 +67,13 @@
   .ba .why { font-size: 30px; color: var(--muted); line-height: 1.45; margin-top: 6px; }
 
   /* CTA */
+  .cta .kw-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 44px; }
+  .cta .kw-list b { font: 700 110px/1 "Poppins"; letter-spacing: 3px; padding: 26px 48px; border-radius: 32px; color: #0b0b0b;
+    background: linear-gradient(180deg, var(--lime-top), var(--lime-mid) 55%, var(--lime-bottom));
+    box-shadow: 0 20px 50px rgba(0,0,0,.6), 0 0 70px rgba(198,255,0,.3), inset 0 3px 0 rgba(255,255,255,.55); }
+  .cta .kw-list.many b { font-size: 60px; padding: 18px 30px; border-radius: 22px; }
+  .cta .kw-reward { font-weight: 700; font-size: 46px; color: #fff; }
+  .cta .kw-reward small { font-weight: 500; font-size: 32px; color: var(--muted); }
   .cta { align-items: center; text-align: center; }
   .cta .logo { width: 300px; margin-bottom: 50px; filter: drop-shadow(0 0 50px rgba(198,255,0,.25)); }
   .cta h2 { font-size: 76px; margin-bottom: 30px; }
@@ -127,7 +134,14 @@
         ${s.why ? `<p class="why">${fmt(s.why)}</p>` : ""}
       </div>`,
 
-    cta: s => `
+    cta: s => s.cta ? `
+      <div class="main cta">
+        <h2>${fmt(s.title || "Free mein chahiye?")}</h2>
+        <p class="text">Comment karo 👇</p>
+        <div class="kw-list ${s.cta.keywords.length > 1 ? "many" : ""}">${s.cta.keywords.map(k => `<b>${k}</b>`).join("")}</div>
+        <p class="text kw-reward">${fmt(s.cta.reward)}<br><small>DM mein free milega</small></p>
+        <span class="pill">${fmt(CTA)}</span>
+      </div>` : `
       <div class="main cta">
         <img class="logo" src="${BRAND}watermark_trimmed.png">
         <h2>${fmt(s.title || "Kaam ka laga?")}</h2>

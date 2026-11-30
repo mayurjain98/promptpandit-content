@@ -60,6 +60,27 @@ const PP = (() => {
     }).join(" ");
   }
 
+  // ---- outro ---------------------------------------------------------------
+  // With spec.cta = {keywords: ["INTRO"], reward: "10 best intro answers"} the
+  // outro becomes a "Comment INTRO" card (the DM bot sends the reward).
+  // Without it: wordmark + follow.
+  function outroHTML(cta) {
+    if (!cta) return `
+      <div class="outro">
+        <img src="../brand/promptpandit_final_wordmark_black.png">
+        <span class="pill">Follow @promptpandit.in</span>
+        <p>Roz naye AI prompts &amp; tools</p>
+      </div>`;
+    const kws = cta.keywords.map(k => `<b>${k}</b>`).join("");
+    return `
+      <div class="outro kw-outro">
+        <div class="kw-label">Comment karo 👇</div>
+        <div class="kw-list ${cta.keywords.length > 1 ? "many" : ""}">${kws}</div>
+        <p class="kw-reward">${fmt(cta.reward)}<br><small>DM mein free milega</small></p>
+        <span class="pill">Follow @promptpandit.in</span>
+      </div>`;
+  }
+
   // ---- scaffold ----------------------------------------------------------
   let els = {};
   function setup(spec, tl) {
@@ -69,11 +90,7 @@ const PP = (() => {
       <div class="progress"><i></i></div>
       <div class="stage"></div>
       <div class="captions"></div>
-      <div class="outro">
-        <img src="../brand/promptpandit_final_wordmark_black.png">
-        <span class="pill">Follow @promptpandit.in</span>
-        <p>Roz naye AI prompts &amp; tools</p>
-      </div>
+      ${outroHTML(spec.cta)}
       <img class="watermark" src="../brand/watermark_trimmed.png">`;
     els = {
       spot: root.querySelector(".spot"), bar: root.querySelector(".progress i"),

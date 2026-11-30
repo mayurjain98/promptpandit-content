@@ -45,6 +45,8 @@ QUEUE = ROOT / "content" / "queue"
 HISTORY = ROOT / "data" / "history.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 CTA = CONFIG["account"]["cta"]
+REWARD_KEYWORDS = {r["keyword"] for r in
+                   json.loads((ROOT / "content" / "rewards" / "rewards.json").read_text())["rewards"]}
 
 
 def slug(text: str) -> str:
@@ -81,6 +83,10 @@ def validate(plan: dict) -> list:
         if len(full_caption(it)) > 2200:
             errors.append(f"{tag}: caption over 2200 characters")
         spec = it["spec"]
+        if spec.get("cta"):
+            unknown = set(spec["cta"]["keywords"]) - REWARD_KEYWORDS
+            if unknown:
+                errors.append(f"{tag}: cta keyword(s) {unknown} have no reward in content/rewards/rewards.json")
         if it["type"] == "carousel":
             n = len(spec["slides"]) + (0 if spec["slides"][-1]["type"] == "cta" else 1)
             if not 7 <= n <= 9:
@@ -89,14 +95,22 @@ def validate(plan: dict) -> list:
             if spec["style"] not in ("kinetic", "comparison", "tool_demo"):
                 errors.append(f"{tag}: unknown reel style {spec['style']}")
             words = sum(len(s["voice"].split()) for s in spec["scenes"])
-            if not 45 <= words <= 110:   # ~20-40 s at our voice speed
-                errors.append(f"{tag}: script has {words} words, aim for 45-110")
+            if not 40 <= words <= 70:   # ~15-22 s at our voice speed, incl. the CTA line
+                errors.append(f"{tag}: script has {words} words, aim for 40-70")
+            if not spec.get("cta"):
+                errors.append(f"{tag}: every Reel needs a keyword cta")
+            elif not re.search("|".join(spec["cta"]["keywords"]), spec["scenes"][-1]["voice"], re.I):
+                errors.append(f"{tag}: last scene's voice must say the comment keyword")
     return errors
 
 
 def full_caption(it: dict) -> str:
     """Final caption: text + CTA + source line (tool posts) + hashtags."""
     parts = [it["caption"].strip()]
+    cta = it["spec"].get("cta")
+    if cta:   # keyword CTA line (the DM bot sends the reward)
+        kws = " / ".join(cta["keywords"])
+        parts.append(f"👇 Comment {kws} karo: {cta['reward'].replace('*', '')} DM mein free milega.")
     if CTA.lower() not in it["caption"].lower():
         parts.append(CTA)
     if it["series"] == "Pandit ji ka Tool":
