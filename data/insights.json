@@ -21,6 +21,18 @@
           "ig_reels_avg_watch_time": 2855,
           "fetched_at": "2026-11-26T18:17:28.299290+00:00",
           "age_hours": 28.0
+        },
+        "7d": {
+          "reach": 75,
+          "views": 89,
+          "likes": 2,
+          "comments": 0,
+          "saved": 2,
+          "shares": 0,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 2855,
+          "fetched_at": "2026-12-02T15:13:47.806440+00:00",
+          "age_hours": 169.0
         }
       }
     },
@@ -205,7 +217,20 @@
       "topic": "Job application email prompt",
       "hook": "Job ke liye email kaise likhein?",
       "style": "comparison",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 101,
+          "views": 108,
+          "likes": 0,
+          "comments": 0,
+          "saved": 4,
+          "shares": 0,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 2263,
+          "fetched_at": "2026-12-02T15:13:47.806440+00:00",
+          "age_hours": 43.0
+        }
+      }
     },
     "2026-11-30_carousel_gemini-notebook-study-tool-from-your-own": {
       "media_id": "18159588133457703",
@@ -216,8 +241,44 @@
       "topic": "Gemini Notebook study tool from your own notes",
       "hook": "Apne notes se AI tutor banao",
       "style": "carousel",
+      "snapshots": {
+        "24h": {
+          "reach": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "fetched_at": "2026-12-02T15:13:47.806440+00:00",
+          "age_hours": 43.0
+        }
+      }
+    },
+    "2026-12-01_reel_mock-interview-practice-prompt": {
+      "media_id": "17879873067580752",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/DgbrtZcqjFl/",
+      "published_at": "2026-12-02T04:21:19.995854+00:00",
+      "series": "Prompt of the Day",
+      "topic": "Mock interview practice prompt",
+      "hook": "Interview se darr lagta hai?",
+      "style": "kinetic",
+      "snapshots": {}
+    },
+    "2026-12-01_carousel_debugging-code-error-prompt": {
+      "media_id": "17899475841615506",
+      "type": "carousel",
+      "permalink": "https://www.instagram.com/p/Dgbr1i3l-5t/",
+      "published_at": "2026-12-02T04:22:08.706697+00:00",
+      "series": "Galat vs Sahi Prompt",
+      "topic": "Debugging code error prompt",
+      "hook": "Code mein error? Aise pucho",
+      "style": "carousel",
       "snapshots": {}
     }
   },
-  "updated_at": "2026-12-01T08:38:23.822511+00:00"
+  "updated_at": "2026-12-02T15:13:47.806440+00:00"
 }
