@@ -198,12 +198,13 @@
       "publish_at_ist": "2026-12-02T13:00:00+05:30",
       "publish_at_utc": "2026-12-02T07:30:00+00:00",
       "files": [
-        "content/queue/2026-12-02_reel_grammarly-for-clear-emails-and-resumes/reel.mp4"
+        "content/published/2026-12-02_reel_grammarly-for-clear-emails-and-resumes/reel.mp4"
       ],
       "caption": "English email likhte waqt doubt hota hai? ✍️\n\nGrammarly grammar, structure aur clarity mein help karta hai, ek click mein paragraph rewrite karta hai, aur tone suggestions deta hai. Sign up free hai.\n\nResume ya email: pehle kahan try karoge? 👇\n\nSave karo, follow karo @promptpandit.in\n\nSource: grammarly.com (official site)\n\n#grammarly #englishwriting #aitools #emailwriting #jobsearch #promptpandit",
       "qa_passed": true,
-      "status": "queued",
-      "overdue_alerted": true
+      "status": "published",
+      "overdue_alerted": true,
+      "permalink": "https://www.instagram.com/reel/DgewO_GRzdR/"
     },
     {
       "id": "2026-12-02_carousel_ai-as-english-speaking-practice-partner-",
@@ -211,17 +212,18 @@
       "publish_at_ist": "2026-12-02T19:30:00+05:30",
       "publish_at_utc": "2026-12-02T14:00:00+00:00",
       "files": [
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_01.jpg",
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_02.jpg",
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_03.jpg",
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_04.jpg",
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_05.jpg",
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_06.jpg",
-        "content/queue/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_07.jpg"
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_01.jpg",
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_02.jpg",
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_03.jpg",
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_04.jpg",
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_05.jpg",
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_06.jpg",
+        "content/published/2026-12-02_carousel_ai-as-english-speaking-practice-partner-/slide_07.jpg"
       ],
       "caption": "English bolne ka partner nahi mil raha? 🗣️\n\nAI ko speaking partner banao: ek time pe ek sawaal, aur har reply ke baad gentle correction. Apni repeated mistakes note karo.\n\nAaj kis topic pe practice karoge? 👇\n\nSave karo, follow karo @promptpandit.in\n\n#spokenenglish #englishspeaking #aiforstudents #promptengineering #communicationskills #promptpandit",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/p/DgewYi3I7BP/"
     }
   ]
 }
