@@ -95,6 +95,18 @@
           "ig_reels_avg_watch_time": 3335,
           "fetched_at": "2026-11-28T23:50:34.643445+00:00",
           "age_hours": 37.4
+        },
+        "7d": {
+          "reach": 106,
+          "views": 123,
+          "likes": 1,
+          "comments": 0,
+          "saved": 3,
+          "shares": 1,
+          "total_interactions": 5,
+          "ig_reels_avg_watch_time": 3341,
+          "fetched_at": "2026-12-05T01:09:24.297514+00:00",
+          "age_hours": 182.7
         }
       }
     },
@@ -120,6 +132,19 @@
           "profile_visits": 0,
           "fetched_at": "2026-11-28T23:50:34.643445+00:00",
           "age_hours": 30.4
+        },
+        "7d": {
+          "reach": 2,
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "fetched_at": "2026-12-05T01:09:24.297514+00:00",
+          "age_hours": 175.7
         }
       }
     },
@@ -328,7 +353,20 @@
       "topic": "Grammarly for clear emails and resumes",
       "hook": "English email likhte waqt doubt hota hai?",
       "style": "tool_demo",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 77,
+          "views": 109,
+          "likes": 2,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 1637,
+          "fetched_at": "2026-12-05T01:09:24.297514+00:00",
+          "age_hours": 40.2
+        }
+      }
     },
     "2026-12-02_carousel_ai-as-english-speaking-practice-partner-": {
       "media_id": "18123558992079177",
@@ -339,8 +377,22 @@
       "topic": "AI as English speaking practice partner prompt",
       "hook": "AI ko banao English speaking partner",
       "style": "carousel",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "fetched_at": "2026-12-05T01:09:24.297514+00:00",
+          "age_hours": 40.2
+        }
+      }
     }
   },
-  "updated_at": "2026-12-03T19:47:25.585029+00:00"
+  "updated_at": "2026-12-05T01:09:24.297514+00:00"
 }
