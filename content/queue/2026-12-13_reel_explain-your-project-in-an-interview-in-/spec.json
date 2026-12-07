@@ -1,0 +1,42 @@
+{
+  "style": "comparison",
+  "title": "Project *explain*",
+  "galat": "So first we thought of an idea, then we had a meeting, then...",
+  "sahi": "Problem: [ ]. My role: [ ]. Tech: [ ]. Result: [ ].",
+  "verdict": "4 parts. *2 minutes.*",
+  "cta": {
+    "keywords": [
+      "PLACEMENT"
+    ],
+    "reward": "*Placement* AI prompt pack"
+  },
+  "scenes": [
+    {
+      "voice": "Stop explaining your project like a story.",
+      "voice_tts": "स्टॉप एक्सप्लेनिंग योर प्रोजेक्ट लाइक अ स्टोरी।",
+      "reveal": "title"
+    },
+    {
+      "voice": "Pehle idea aaya, phir meeting hui. Interviewer bore ho gaya.",
+      "voice_tts": "पहले आइडिया आया, फिर मीटिंग हुई। इंटरव्यूअर बोर हो गया।",
+      "reveal": "galat"
+    },
+    {
+      "voice": "Sahi: problem, aapka role, tech, aur result.",
+      "voice_tts": "सही: प्रॉब्लम, आपका रोल, टेक, और रिज़ल्ट।",
+      "reveal": "sahi"
+    },
+    {
+      "voice": "AI ko details do, aur 2 minute ka version maango.",
+      "voice_tts": "एआई को डिटेल्स दो, और टू मिनट का वर्ज़न मांगो।",
+      "reveal": "verdict"
+    },
+    {
+      "voice": "Comment karo PLACEMENT, project prompt DM mein.",
+      "voice_tts": "कमेंट करो प्लेसमेंट, प्रोजेक्ट प्रॉम्प्ट डी एम में।",
+      "reveal": "verdict"
+    }
+  ],
+  "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
+  "series": "Galat vs Sahi Prompt"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-11_reel_daily-seating-arrangement-puzzle-practic",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "Daily seating arrangement puzzle practice with AI",
+  "hook": "Nobody tells you: AI roz naya seating puzzle dega.",
+  "caption": "READY",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-11_reel_daily-seating-arrangement-puzzle-practic/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-11T13:00:00+05:30",
+  "publish_at_utc": "2026-12-11T07:30:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#3 Nobody Tells You",
+  "keyword": "BANK",
+  "hook_score": 52.2,
+  "spoken_s": 11.43
+}

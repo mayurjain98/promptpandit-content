@@ -1,0 +1,47 @@
+{
+  "style": "comparison",
+  "title": "Resume *bullet*",
+  "galat": "Worked on a sales project.",
+  "sahi": "Built an [Excel] sales tracker for [5] stores that cut weekly reporting time by [X hours].",
+  "verdict": "Verb + kaam + *result*",
+  "cta": {
+    "keywords": [
+      "PLACEMENT"
+    ],
+    "reward": "*Placement* AI prompt pack"
+  },
+  "scenes": [
+    {
+      "voice": "Freshers, resume bullet aise likho. Galat vs sahi.",
+      "voice_tts": "फ्रेशर्स, रिज़्यूमे बुलेट ऐसे लिखो। ग़लत वर्सेस सही।",
+      "reveal": "title"
+    },
+    {
+      "voice": "Galat: worked on a sales project.",
+      "voice_tts": "ग़लत: वर्क्ड ऑन अ सेल्स प्रोजेक्ट।",
+      "reveal": "galat"
+    },
+    {
+      "voice": "Isse recruiter ko pata hi nahi chalta aapne kya kiya.",
+      "voice_tts": "इससे रिक्रूटर को पता ही नहीं चलता आपने क्या किया।",
+      "reveal": "galat"
+    },
+    {
+      "voice": "Sahi: action verb, kaam, aur result. Number sirf sach wala.",
+      "voice_tts": "सही: एक्शन वर्ब, काम, और रिज़ल्ट। नंबर सिर्फ़ सच वाला।",
+      "reveal": "sahi"
+    },
+    {
+      "voice": "AI ko bolo: rewrite my bullet with a strong verb.",
+      "voice_tts": "एआई को बोलो: री राइट माई बुलेट विद अ स्ट्रॉन्ग वर्ब।",
+      "reveal": "verdict"
+    },
+    {
+      "voice": "Comment karo PLACEMENT, resume prompts DM mein.",
+      "voice_tts": "कमेंट करो प्लेसमेंट, रिज़्यूमे प्रॉम्प्ट्स डी एम में।",
+      "reveal": "verdict"
+    }
+  ],
+  "id": "2026-12-10_reel_resume-bullet-points-for-freshers-galat-",
+  "series": "Galat vs Sahi Prompt"
+}

@@ -24,6 +24,7 @@ brand:
 # Posting times in IST (UTC+5:30). Workflows convert to UTC.
 slots:
   reel: "13:00"                   # 07:30 UTC
+  reel_evening: "19:30"           # 14:00 UTC (2-Reels-a-day weeks)
   carousel: "19:30"               # 14:00 UTC
 
 series:

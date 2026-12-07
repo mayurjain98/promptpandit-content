@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-09_reel_30-day-ssc-revision-plan-prompt",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "30-day SSC revision plan prompt",
+  "hook": "SSC aspirants, stop guessing. 30 din ka revision plan.",
+  "caption": "READY",
+  "sources": [
+    "https://gemini.google.com/",
+    "https://ssc.gov.in/"
+  ],
+  "files": [
+    "content/queue/2026-12-09_reel_30-day-ssc-revision-plan-prompt/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-09T13:00:00+05:30",
+  "publish_at_utc": "2026-12-09T07:30:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#14 The Callout",
+  "keyword": "SSC",
+  "hook_score": 59.6,
+  "spoken_s": 12.29
+}

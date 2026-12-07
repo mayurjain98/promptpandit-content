@@ -77,7 +77,7 @@ const PP = (() => {
         <div class="kw-label">Comment karo 👇</div>
         <div class="kw-list ${cta.keywords.length > 1 ? "many" : ""}">${kws}</div>
         <p class="kw-reward">${fmt(cta.reward)}<br><small>DM mein free milega</small></p>
-        <span class="pill">Follow @promptpandit.in</span>
+        <p class="kw-handle">@promptpandit.in</p>
       </div>`;
   }
 
@@ -107,7 +107,12 @@ const PP = (() => {
     const tl = window.__tl;
     els.spot.style.transform = `translate(${Math.sin(t * 0.35) * 60}px, ${Math.cos(t * 0.27) * 80}px)`;
     els.bar.style.width = `${clamp(t / tl.outroStart) * 100}%`;
-    window.STYLE.update(t, window.__spec, tl);
+    // The hook card must be fully visible at frame 1 (it's the first thing a
+    // scroller sees, and often the cover). So until the first scene's entrance
+    // animation would have finished, draw the visuals as if it already had.
+    // Captions below still follow the real time, in sync with the voice.
+    const HOOK_READY = (tl.scenes[0] ? tl.scenes[0].start : 0) + 0.9;
+    window.STYLE.update(Math.max(t, HOOK_READY), window.__spec, tl);
     updateCaptions(t, tl, els.caps);
     // Outro fades in, and lifts slightly.
     const k = easeOut(prog(t, tl.outroStart, 0.5));

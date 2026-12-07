@@ -1,0 +1,40 @@
+{
+  "style": "kinetic",
+  "cta": {
+    "keywords": [
+      "INTRO"
+    ],
+    "reward": "*10 ready* intro answers"
+  },
+  "scenes": [
+    {
+      "voice": "Ye 60 second intro AI ne 1 prompt se likha.",
+      "voice_tts": "ये सिक्स्टी सेकंड इंट्रो एआई ने वन प्रॉम्प्ट से लिखा।",
+      "kicker": "Example",
+      "text": "\"I'm a *B.Com* fresher who built an *Excel* sales tracker...\""
+    },
+    {
+      "voice": "Secret sirf 4 details hain.",
+      "voice_tts": "सीक्रेट सिर्फ़ फ़ोर डिटेल्स हैं।",
+      "text": "Sirf *4 details*"
+    },
+    {
+      "voice": "Role, degree, ek project, aur do skills.",
+      "voice_tts": "रोल, डिग्री, एक प्रोजेक्ट, और दो स्किल्स।",
+      "text": "Role · Degree · *Project* · Skills"
+    },
+    {
+      "voice": "Phir likho: write a 60 second intro in simple English.",
+      "voice_tts": "फिर लिखो: राइट अ सिक्स्टी सेकंड इंट्रो इन सिंपल इंग्लिश।",
+      "kicker": "Copy this",
+      "text": "\"Write a *60-second intro* in simple English.\""
+    },
+    {
+      "voice": "Comment karo INTRO, 10 ready intros DM mein.",
+      "voice_tts": "कमेंट करो इंट्रो, टेन रेडी इंट्रोज़ डी एम में।",
+      "text": "Comment *INTRO*"
+    }
+  ],
+  "id": "2026-12-08_reel_60-second-interview-intro-for-freshers-f",
+  "series": "Prompt of the Day"
+}

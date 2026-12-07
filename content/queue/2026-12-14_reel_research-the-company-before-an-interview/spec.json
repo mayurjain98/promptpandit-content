@@ -1,0 +1,39 @@
+{
+  "style": "kinetic",
+  "cta": {
+    "keywords": [
+      "PLACEMENT"
+    ],
+    "reward": "*Placement* AI prompt pack"
+  },
+  "scenes": [
+    {
+      "voice": "Nobody tells you: interviewer company ke baare mein poochega.",
+      "voice_tts": "नोबडी टेल्स यू: इंटरव्यूअर कंपनी के बारे में पूछेगा।",
+      "text": "Company ke baare mein *poochega*"
+    },
+    {
+      "voice": "10 minute ka research, AI ke saath.",
+      "voice_tts": "टेन मिनट का रिसर्च, एआई के साथ।",
+      "text": "*10-minute* research"
+    },
+    {
+      "voice": "Likho: what should I research about this company?",
+      "voice_tts": "लिखो: व्हाट शुड आई रिसर्च अबाउट दिस कंपनी?",
+      "kicker": "Copy this",
+      "text": "\"What should I *research* about [company]?\""
+    },
+    {
+      "voice": "Aur: give me 3 smart questions to ask at the end.",
+      "voice_tts": "और: गिव मी थ्री स्मार्ट क्वेश्चन्स टू आस्क एट द एंड।",
+      "text": "+ *3 smart questions*"
+    },
+    {
+      "voice": "Comment karo PLACEMENT, poora pack DM mein.",
+      "voice_tts": "कमेंट करो प्लेसमेंट, पूरा पैक डी एम में।",
+      "text": "Comment *PLACEMENT*"
+    }
+  ],
+  "id": "2026-12-14_reel_research-the-company-before-an-interview",
+  "series": "Prompt of the Day"
+}

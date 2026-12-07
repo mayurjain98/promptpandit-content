@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-08_reel_60-second-interview-intro-for-freshers-f",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "60-second interview intro for freshers from one prompt",
+  "hook": "Ye 60 second intro AI ne 1 prompt se likha.",
+  "caption": "REVIEW",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-08_reel_60-second-interview-intro-for-freshers-f/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-08T19:30:00+05:30",
+  "publish_at_utc": "2026-12-08T14:00:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#24 The Reveal",
+  "keyword": "INTRO",
+  "hook_score": 50.6,
+  "spoken_s": 11.43
+}

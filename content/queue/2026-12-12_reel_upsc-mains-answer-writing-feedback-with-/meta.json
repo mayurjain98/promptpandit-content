@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-12_reel_upsc-mains-answer-writing-feedback-with-",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "UPSC mains answer writing feedback with AI",
+  "hook": "Nobody tells you: AI aapka mains answer check karega.",
+  "caption": "REVIEW",
+  "sources": [
+    "https://gemini.google.com/",
+    "https://upsc.gov.in/"
+  ],
+  "files": [
+    "content/queue/2026-12-12_reel_upsc-mains-answer-writing-feedback-with-/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-12T19:30:00+05:30",
+  "publish_at_utc": "2026-12-12T14:00:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#3 Nobody Tells You",
+  "keyword": "UPSC",
+  "hook_score": 52.2,
+  "spoken_s": 12.57
+}

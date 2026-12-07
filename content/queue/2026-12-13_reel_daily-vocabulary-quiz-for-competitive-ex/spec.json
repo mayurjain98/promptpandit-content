@@ -1,0 +1,39 @@
+{
+  "style": "kinetic",
+  "cta": {
+    "keywords": [
+      "SSC"
+    ],
+    "reward": "*SSC* AI prompt pack"
+  },
+  "scenes": [
+    {
+      "voice": "Stop memorising word lists. AI se vocab quiz lo.",
+      "voice_tts": "स्टॉप मेमोराइज़िंग वर्ड लिस्ट्स। एआई से वोकैब क्विज़ लो।",
+      "text": "List nahi, *quiz*"
+    },
+    {
+      "voice": "Likho: give me 15 exam words with Hindi meaning.",
+      "voice_tts": "लिखो: गिव मी फ़िफ़्टीन एग्ज़ाम वर्ड्स विद हिंदी मीनिंग।",
+      "kicker": "Copy this",
+      "text": "\"*15 words* with Hindi meaning.\""
+    },
+    {
+      "voice": "Har word ka ek example sentence bhi maango.",
+      "voice_tts": "हर वर्ड का एक एग्ज़ाम्पल सेंटेंस भी मांगो।",
+      "text": "+ *example* sentence"
+    },
+    {
+      "voice": "Phir bolo: quiz me in mixed order.",
+      "voice_tts": "फिर बोलो: क्विज़ मी इन मिक्स्ड ऑर्डर।",
+      "text": "\"Quiz me in *mixed order*.\""
+    },
+    {
+      "voice": "Comment karo SSC, aur words yaad rakho.",
+      "voice_tts": "कमेंट करो एस एस सी, और वर्ड्स याद रखो।",
+      "text": "Comment *SSC*"
+    }
+  ],
+  "id": "2026-12-13_reel_daily-vocabulary-quiz-for-competitive-ex",
+  "series": "Prompt of the Day"
+}

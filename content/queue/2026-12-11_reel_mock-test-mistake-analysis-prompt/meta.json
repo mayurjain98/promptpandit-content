@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-11_reel_mock-test-mistake-analysis-prompt",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "Mock test mistake analysis prompt",
+  "hook": "Stop just checking your score. Mistakes ko group karo.",
+  "caption": "REVIEW",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-11_reel_mock-test-mistake-analysis-prompt/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-11T19:30:00+05:30",
+  "publish_at_utc": "2026-12-11T14:00:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#2 Negative Command",
+  "keyword": "SSC",
+  "hook_score": 87.0,
+  "spoken_s": 12.0
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
+  "type": "reel",
+  "series": "Galat vs Sahi Prompt",
+  "topic": "Explain your project in an interview in two minutes",
+  "hook": "Stop explaining your project like a story.",
+  "caption": "READY",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-13_reel_explain-your-project-in-an-interview-in-/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-13T13:00:00+05:30",
+  "publish_at_utc": "2026-12-13T07:30:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#2 Negative Command",
+  "keyword": "PLACEMENT",
+  "hook_score": 52.2,
+  "spoken_s": 11.71
+}

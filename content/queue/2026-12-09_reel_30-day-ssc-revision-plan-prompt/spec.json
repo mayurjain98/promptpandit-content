@@ -1,0 +1,39 @@
+{
+  "style": "kinetic",
+  "cta": {
+    "keywords": [
+      "SSC"
+    ],
+    "reward": "*SSC* AI prompt pack"
+  },
+  "scenes": [
+    {
+      "voice": "SSC aspirants, stop guessing. 30 din ka revision plan.",
+      "voice_tts": "एस एस सी एस्पिरेंट्स, स्टॉप गेसिंग। थर्टी दिन का रिवीज़न प्लान।",
+      "text": "SSC: *30-day* plan"
+    },
+    {
+      "voice": "Plan banane se pehle, AI ko teen cheezein batao.",
+      "voice_tts": "प्लान बनाने से पहले, एआई को तीन चीज़ें बताओ।",
+      "text": "AI ko *3 cheezein* do"
+    },
+    {
+      "voice": "Exam date, roz ke ghante, aur weak subjects.",
+      "voice_tts": "एग्ज़ाम डेट, रोज़ के घंटे, और वीक सब्जेक्ट्स।",
+      "text": "Date · Hours · *Weak subjects*"
+    },
+    {
+      "voice": "Phir maango: week-wise plan, har week ek mock test.",
+      "voice_tts": "फिर मांगो: वीक वाइज़ प्लान, हर वीक एक मॉक टेस्ट।",
+      "kicker": "Ask for",
+      "text": "Week-wise plan + *weekly mock*"
+    },
+    {
+      "voice": "Comment karo SSC, poora prompt pack DM mein.",
+      "voice_tts": "कमेंट करो एस एस सी, पूरा प्रॉम्प्ट पैक डी एम में।",
+      "text": "Comment *SSC*"
+    }
+  ],
+  "id": "2026-12-09_reel_30-day-ssc-revision-plan-prompt",
+  "series": "Prompt of the Day"
+}

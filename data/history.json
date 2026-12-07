@@ -124,5 +124,159 @@
     "hook": "AI ko banao English speaking partner",
     "style": "carousel",
     "planned_for": "2026-12-02T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-08_reel_mcq-practice-test-from-your-own-chapter-",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "MCQ practice test from your own chapter text",
+    "hook": "Stop making MCQs by hand. AI 10 MCQ bana dega.",
+    "style": "kinetic",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 80.2,
+    "planned_for": "2026-12-08T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-08_reel_60-second-interview-intro-for-freshers-f",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "60-second interview intro for freshers from one prompt",
+    "hook": "Ye 60 second intro AI ne 1 prompt se likha.",
+    "style": "kinetic",
+    "hook_formula": "#24 The Reveal",
+    "hook_score": 50.6,
+    "planned_for": "2026-12-08T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-09_reel_30-day-ssc-revision-plan-prompt",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "30-day SSC revision plan prompt",
+    "hook": "SSC aspirants, stop guessing. 30 din ka revision plan.",
+    "style": "kinetic",
+    "hook_formula": "#14 The Callout",
+    "hook_score": 59.6,
+    "planned_for": "2026-12-09T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-09_reel_why-should-we-hire-you-answer-in-three-l",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "Why should we hire you answer in three lines",
+    "hook": "Why should we hire you? Answer sirf 3 lines.",
+    "style": "kinetic",
+    "hook_formula": "#16 The Verbatim Question",
+    "hook_score": 84.4,
+    "planned_for": "2026-12-09T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-10_reel_resume-bullet-points-for-freshers-galat-",
+    "type": "reel",
+    "series": "Galat vs Sahi Prompt",
+    "topic": "Resume bullet points for freshers galat vs sahi",
+    "hook": "Freshers, resume bullet aise likho. Galat vs sahi.",
+    "style": "comparison",
+    "hook_formula": "#14 The Callout",
+    "hook_score": 56.0,
+    "planned_for": "2026-12-10T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-10_reel_what-is-your-weakness-interview-answer",
+    "type": "reel",
+    "series": "Galat vs Sahi Prompt",
+    "topic": "What is your weakness interview answer",
+    "hook": "Stop saying my weakness is perfectionism.",
+    "style": "comparison",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 51.0,
+    "planned_for": "2026-12-10T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-11_reel_daily-seating-arrangement-puzzle-practic",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "Daily seating arrangement puzzle practice with AI",
+    "hook": "Nobody tells you: AI roz naya seating puzzle dega.",
+    "style": "kinetic",
+    "hook_formula": "#3 Nobody Tells You",
+    "hook_score": 52.2,
+    "planned_for": "2026-12-11T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-11_reel_mock-test-mistake-analysis-prompt",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "Mock test mistake analysis prompt",
+    "hook": "Stop just checking your score. Mistakes ko group karo.",
+    "style": "kinetic",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 87.0,
+    "planned_for": "2026-12-11T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-12_reel_cat-reading-comprehension-practice-passa",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "CAT reading comprehension practice passage with AI",
+    "hook": "Stop searching RC passages. AI 1 minute mein dega.",
+    "style": "kinetic",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 80.2,
+    "planned_for": "2026-12-12T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-12_reel_upsc-mains-answer-writing-feedback-with-",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "UPSC mains answer writing feedback with AI",
+    "hook": "Nobody tells you: AI aapka mains answer check karega.",
+    "style": "kinetic",
+    "hook_formula": "#3 Nobody Tells You",
+    "hook_score": 52.2,
+    "planned_for": "2026-12-12T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
+    "type": "reel",
+    "series": "Galat vs Sahi Prompt",
+    "topic": "Explain your project in an interview in two minutes",
+    "hook": "Stop explaining your project like a story.",
+    "style": "comparison",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 52.2,
+    "planned_for": "2026-12-13T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-13_reel_daily-vocabulary-quiz-for-competitive-ex",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "Daily vocabulary quiz for competitive exam English",
+    "hook": "Stop memorising word lists. AI se vocab quiz lo.",
+    "style": "kinetic",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 51.0,
+    "planned_for": "2026-12-13T19:30:00+05:30"
+  },
+  {
+    "id": "2026-12-14_reel_30-second-campus-placement-self-introduc",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "30-second campus placement self introduction",
+    "hook": "Stop giving 3 minute intros. 30 second kaafi hain.",
+    "style": "kinetic",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 83.2,
+    "planned_for": "2026-12-14T13:00:00+05:30"
+  },
+  {
+    "id": "2026-12-14_reel_research-the-company-before-an-interview",
+    "type": "reel",
+    "series": "Prompt of the Day",
+    "topic": "Research the company before an interview in ten minutes",
+    "hook": "Nobody tells you: interviewer company ke baare mein poochega.",
+    "style": "kinetic",
+    "hook_formula": "#3 Nobody Tells You",
+    "hook_score": 50.8,
+    "planned_for": "2026-12-14T19:30:00+05:30"
   }
 ]

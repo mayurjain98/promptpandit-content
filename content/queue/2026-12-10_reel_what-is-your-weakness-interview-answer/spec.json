@@ -1,0 +1,47 @@
+{
+  "style": "comparison",
+  "title": "Weakness *answer*",
+  "galat": "My weakness is that I am a perfectionist.",
+  "sahi": "I used to hesitate in public speaking, so I now present in every [class / team] meeting to improve.",
+  "verdict": "Real weakness + *fix*",
+  "cta": {
+    "keywords": [
+      "PLACEMENT"
+    ],
+    "reward": "*HR round* AI prompts"
+  },
+  "scenes": [
+    {
+      "voice": "Stop saying my weakness is perfectionism.",
+      "voice_tts": "स्टॉप सेइंग माई वीकनेस इज़ परफ़ेक्शनिज़्म।",
+      "reveal": "title"
+    },
+    {
+      "voice": "Ye answer har interviewer roz sunta hai.",
+      "voice_tts": "ये आंसर हर इंटरव्यूअर रोज़ सुनता है।",
+      "reveal": "galat"
+    },
+    {
+      "voice": "Sahi tareeka: ek real weakness batao.",
+      "voice_tts": "सही तरीका: एक रियल वीकनेस बताओ।",
+      "reveal": "sahi"
+    },
+    {
+      "voice": "Aur saath mein, aap use kaise fix kar rahe ho.",
+      "voice_tts": "और साथ में, आप उसे कैसे फ़िक्स कर रहे हो।",
+      "reveal": "sahi"
+    },
+    {
+      "voice": "Honest answer, perfectionism se zyada strong lagta hai.",
+      "voice_tts": "ऑनेस्ट आंसर, परफ़ेक्शनिज़्म से ज़्यादा स्ट्रॉन्ग लगता है।",
+      "reveal": "verdict"
+    },
+    {
+      "voice": "Comment karo PLACEMENT, HR prompts DM mein.",
+      "voice_tts": "कमेंट करो प्लेसमेंट, एच आर प्रॉम्प्ट्स डी एम में।",
+      "reveal": "verdict"
+    }
+  ],
+  "id": "2026-12-10_reel_what-is-your-weakness-interview-answer",
+  "series": "Galat vs Sahi Prompt"
+}

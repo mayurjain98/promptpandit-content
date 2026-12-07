@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-14_reel_30-second-campus-placement-self-introduc",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "30-second campus placement self introduction",
+  "hook": "Stop giving 3 minute intros. 30 second kaafi hain.",
+  "caption": "READY",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-14_reel_30-second-campus-placement-self-introduc/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-14T13:00:00+05:30",
+  "publish_at_utc": "2026-12-14T07:30:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#2 Negative Command",
+  "keyword": "INTRO",
+  "hook_score": 83.2,
+  "spoken_s": 11.43
+}

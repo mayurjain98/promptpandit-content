@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-10_reel_what-is-your-weakness-interview-answer",
+  "type": "reel",
+  "series": "Galat vs Sahi Prompt",
+  "topic": "What is your weakness interview answer",
+  "hook": "Stop saying my weakness is perfectionism.",
+  "caption": "REVIEW",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-10_reel_what-is-your-weakness-interview-answer/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-10T19:30:00+05:30",
+  "publish_at_utc": "2026-12-10T14:00:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#2 Negative Command",
+  "keyword": "PLACEMENT",
+  "hook_score": 51.0,
+  "spoken_s": 12.57
+}

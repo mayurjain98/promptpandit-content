@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-10_reel_resume-bullet-points-for-freshers-galat-",
+  "type": "reel",
+  "series": "Galat vs Sahi Prompt",
+  "topic": "Resume bullet points for freshers galat vs sahi",
+  "hook": "Freshers, resume bullet aise likho. Galat vs sahi.",
+  "caption": "READY",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-10_reel_resume-bullet-points-for-freshers-galat-/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-10T13:00:00+05:30",
+  "publish_at_utc": "2026-12-10T07:30:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#14 The Callout",
+  "keyword": "PLACEMENT",
+  "hook_score": 56.0,
+  "spoken_s": 14.57
+}

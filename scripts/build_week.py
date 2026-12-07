@@ -58,26 +58,92 @@ def norm(topic: str) -> str:
     return re.sub(r"[^a-z0-9 ]", "", topic.lower()).strip()
 
 
+# ---------------------------------------------------------- quality gate ---
+# Uses the ig-* skills (installed in ~/.claude/skills) when present:
+#   hookscore.py  hook >= 50          (English-biased: Hinglish scores low)
+#   beats.py      hook <= 3 s, every beat <= 4.5 s at our TTS pace (210 wpm)
+#   caption.py    one ask, no FAIL, search terms present
+SKILLS = Path.home() / ".claude" / "skills"
+WPM = 210
+
+
+def _tool(rel: str, args: list, text: str = None):
+    path = SKILLS / rel
+    if not path.exists():
+        return None
+    r = subprocess.run(["python3", str(path), *args, "--json"], input=text, capture_output=True, text=True)
+    try:
+        return json.loads(r.stdout)
+    except json.JSONDecodeError:
+        return None
+
+
+def quality(it: dict) -> tuple:
+    """(errors, metrics) for one Reel."""
+    errors, m = [], {}
+    tag = f"day {it['day']} {it.get('slot', '')} reel".replace("  ", " ")
+    hs = _tool("ig-reel/hookscore.py", ["--hook", it["hook"]])
+    if hs:
+        m["hook_score"] = hs["score"]
+        if hs["score"] < 50:
+            errors.append(f"{tag}: hook scores {hs['score']} (<50, weakest {hs['weakest']}): {it['hook']}")
+    script = "\n".join(sc["voice"] for sc in it["spec"]["scenes"])
+    bt = _tool("ig-reel/beats.py", ["-", "--wpm", str(WPM)], script)
+    if bt:
+        m["spoken_s"] = bt["total_seconds"]
+        if bt["beats"] and bt["beats"][0]["dur"] > 3.0:
+            errors.append(f"{tag}: hook line takes {bt['beats'][0]['dur']}s to say (max 3s)")
+        long = [b["n"] for b in bt["beats"] if b["dur"] > 4.5]
+        if long:
+            errors.append(f"{tag}: beat(s) {long} longer than 4.5s; split them")
+    cap = _tool("ig-caption/caption.py", ["-", "--keywords", ",".join(it.get("search_terms", []))],
+                full_caption(it))
+    if cap:
+        m["caption"] = cap["verdict"]
+        # The linter reads "tell me ..." as a question to the viewer, which misfires on
+        # the search phrase "tell me about yourself". Our captions never contain "?",
+        # so count that ask only when there really is a question mark.
+        asks = [a for a in cap.get("asks", []) if a != "answer a question" or "?" in it["caption"]]
+        bad = [f"{c['check']}: {c['detail']}" for c in cap["checks"]
+               if c["check"] != "ONE ASK" and
+               (c["status"] == "FAIL" or (c["check"] == "SEARCH TERMS" and c["status"] != "PASS"))]
+        if len(asks) > 1:
+            bad.append(f"ONE ASK: {len(asks)} asks ({', '.join(asks)})")
+        if "?" in it["caption"]:
+            bad.append("no questions in the caption: the keyword is the only ask")
+        if bad:
+            errors.append(f"{tag}: caption: " + "; ".join(bad))
+    return errors, m
+
+
 # ------------------------------------------------------------ validation ---
 def validate(plan: dict) -> list:
     errors = []
     items = plan["items"]
     history = {norm(h["topic"]) for h in json.loads(HISTORY.read_text())}
-    for kind in ("reel", "carousel"):
-        days = sorted(i["day"] for i in items if i["type"] == kind)
-        if days != list(range(1, 8)):
-            errors.append(f"need one {kind} for each day 1-7, got days {days}")
+    if plan.get("format") == "reels_only":   # 2 Reels a day: midday + evening
+        for slot in ("midday", "evening"):
+            days = sorted(i["day"] for i in items if i["type"] == "reel" and i.get("slot") == slot)
+            if days != list(range(1, 8)):
+                errors.append(f"need one {slot} reel for each day 1-7, got days {days}")
+        if any(i["type"] != "reel" for i in items):
+            errors.append("reels_only plan contains non-reel items")
+    else:
+        for kind in ("reel", "carousel"):
+            days = sorted(i["day"] for i in items if i["type"] == kind)
+            if days != list(range(1, 8)):
+                errors.append(f"need one {kind} for each day 1-7, got days {days}")
     seen = set()
     for it in items:
-        tag = f"day {it['day']} {it['type']}"
+        tag = f"day {it['day']} {it.get('slot', '')} {it['type']}".replace("  ", " ")
         key = norm(it["topic"])
         if key in history:
             errors.append(f"{tag}: topic already used before: {it['topic']}")
         if key in seen:
             errors.append(f"{tag}: duplicate topic this week: {it['topic']}")
         seen.add(key)
-        if not 5 <= len(it["hashtags"]) <= 8:
-            errors.append(f"{tag}: needs 5-8 hashtags, has {len(it['hashtags'])}")
+        if not 3 <= len(it["hashtags"]) <= 5:   # Instagram caps hashtags at 5
+            errors.append(f"{tag}: needs 3-5 hashtags, has {len(it['hashtags'])}")
         if not it.get("sources"):
             errors.append(f"{tag}: no source URLs")
         if len(full_caption(it)) > 2200:
@@ -101,18 +167,26 @@ def validate(plan: dict) -> list:
                 errors.append(f"{tag}: every Reel needs a keyword cta")
             elif not re.search("|".join(spec["cta"]["keywords"]), spec["scenes"][-1]["voice"], re.I):
                 errors.append(f"{tag}: last scene's voice must say the comment keyword")
+            if not it.get("search_terms"):
+                errors.append(f"{tag}: add 2-3 search_terms (phrases students type into search)")
+            q_err, _ = quality(it)
+            errors += q_err
     return errors
 
 
 def full_caption(it: dict) -> str:
     """Final caption: text + CTA + source line (tool posts) + hashtags."""
-    parts = [it["caption"].strip()]
     cta = it["spec"].get("cta")
-    if cta:   # keyword CTA line (the DM bot sends the reward)
+    if cta:
+        # One ask, in line 1 (the part shown before "... more"): the keyword.
+        # The DM bot sends the reward. No second "save/follow" ask.
         kws = " / ".join(cta["keywords"])
-        parts.append(f"👇 Comment {kws} karo: {cta['reward'].replace('*', '')} DM mein free milega.")
-    if CTA.lower() not in it["caption"].lower():
-        parts.append(CTA)
+        parts = [f"Comment {kws} karo, {cta['reward'].replace('*', '')} DM mein free milega.",
+                 it["caption"].strip()]
+    else:
+        parts = [it["caption"].strip()]
+        if CTA.lower() not in it["caption"].lower():
+            parts.append(CTA)
     if it["series"] == "Pandit ji ka Tool":
         hosts = sorted({re.sub(r"^www\.", "", s.split("/")[2]) for s in it["sources"]})
         parts.append("Source: " + ", ".join(hosts) + " (official site)")
@@ -121,8 +195,9 @@ def full_caption(it: dict) -> str:
 
 
 # -------------------------------------------------------------- building ---
-def publish_time(week_start: date, day: int, kind: str) -> datetime:
-    hh, mm = map(int, CONFIG["slots"][kind].split(":"))
+def publish_time(week_start: date, day: int, kind: str, slot: str = None) -> datetime:
+    key = "reel_evening" if (kind == "reel" and slot == "evening") else kind
+    hh, mm = map(int, CONFIG["slots"][key].split(":"))
     d = week_start + timedelta(days=day - 1)
     return datetime(d.year, d.month, d.day, hh, mm, tzinfo=IST)
 
@@ -135,7 +210,7 @@ def qa(kind: str, target: Path) -> bool:
 
 
 def build_item(it: dict, week_start: date) -> dict:
-    when = publish_time(week_start, it["day"], it["type"])
+    when = publish_time(week_start, it["day"], it["type"], it.get("slot"))
     item_id = f"{when:%Y-%m-%d}_{it['type']}_{slug(it['topic'])}"
     out = QUEUE / item_id
     out.mkdir(parents=True, exist_ok=True)
@@ -154,6 +229,8 @@ def build_item(it: dict, week_start: date) -> dict:
         "files": [f"content/queue/{item_id}/{f}" for f in files],
         "publish_at_ist": when.isoformat(), "publish_at_utc": when.astimezone(timezone.utc).isoformat(),
         "qa_passed": ok,
+        **({"hook_formula": it.get("hook_formula"), "keyword": ",".join(it["spec"]["cta"]["keywords"]),
+            **quality(it)[1]} if it["type"] == "reel" and it["spec"].get("cta") else {}),
     }
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
     (out / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=2))
@@ -180,6 +257,7 @@ def add_history(plan: dict, metas: list):
         if m and m["id"] not in known:
             history.append({"id": m["id"], "type": it["type"], "series": it["series"], "topic": it["topic"],
                             "hook": it["hook"], "style": it["spec"].get("style", "carousel"),
+                            "hook_formula": it.get("hook_formula"), "hook_score": m.get("hook_score"),
                             "planned_for": m["publish_at_ist"]})
     HISTORY.write_text(json.dumps(history, ensure_ascii=False, indent=2))
 

@@ -1,0 +1,919 @@
+{
+  "week_start": "2026-12-08",
+  "format": "reels_only",
+  "notes": "Week 2. Audit: kinetic held viewers longest, tool_demo weakest, every week-1 hook was a question. This week: statement hooks from swipe.md formulas, no tool_demo, keyword CTA on every Reel. 'Free' only refers to our DM prompt packs.",
+  "items": [
+    {
+      "day": 1,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "MCQ practice test from your own chapter text",
+      "hook": "Stop making MCQs by hand. AI 10 MCQ bana dega.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "MCQ practice",
+        "exam preparation"
+      ],
+      "caption": "Chapter ka text copy karo, AI ko do, aur 10 MCQ ka test lo. Answers baad mein maango, taaki khud check kar sako.\n\nMCQ practice aur exam preparation ke liye ye prompt SSC, Bank, UPSC aur CAT sab mein kaam aata hai. AI galti kar sakta hai, answers book se verify karo.",
+      "hashtags": [
+        "#mcqpractice",
+        "#examprep",
+        "#sscexam",
+        "#chatgptprompts"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only, no tool claims. 'AI can make mistakes' shown on gemini.google.com"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "SSC",
+            "BANK",
+            "UPSC",
+            "CAT"
+          ],
+          "reward": "Apne exam ka *AI prompt pack*"
+        },
+        "scenes": [
+          {
+            "voice": "Stop making MCQs by hand. AI 10 MCQ bana dega.",
+            "voice_tts": "स्टॉप मेकिंग एम सी क्यूज़ बाय हैंड। एआई दस एम सी क्यू बना देगा।",
+            "text": "*10 MCQ*. Haath se nahi."
+          },
+          {
+            "voice": "Bas chapter ka text copy karke paste karo.",
+            "voice_tts": "बस चैप्टर का टेक्स्ट कॉपी करके पेस्ट करो।",
+            "text": "Chapter text *paste* karo"
+          },
+          {
+            "voice": "Phir likho: make 10 MCQs from this, answers at the end.",
+            "voice_tts": "फिर लिखो: मेक टेन एम सी क्यूज़ फ्रॉम दिस, आंसर्स एट द एंड।",
+            "kicker": "Copy this",
+            "text": "\"Make *10 MCQs* from this. Answers at the end.\""
+          },
+          {
+            "voice": "Pehle khud solve karo, phir answers dekho.",
+            "voice_tts": "पहले ख़ुद सॉल्व करो, फिर आंसर्स देखो।",
+            "text": "Pehle *solve*, phir check"
+          },
+          {
+            "voice": "Comment karo apna exam: SSC, Bank, UPSC ya CAT. Pack DM mein.",
+            "voice_tts": "कमेंट करो अपना एग्ज़ाम: एस एस सी, बैंक, यू पी एस सी या कैट। पैक डी एम में।",
+            "text": "Comment *apna exam*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 1,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "60-second interview intro for freshers from one prompt",
+      "hook": "Ye 60 second intro AI ne 1 prompt se likha.",
+      "hook_formula": "#24 The Reveal",
+      "search_terms": [
+        "tell me about yourself",
+        "interview intro for freshers"
+      ],
+      "caption": "Tell me about yourself ka answer 60 second ka hona chahiye: role, degree, ek project, do skills.\n\nInterview intro for freshers banane ke liye AI ko ye 4 details do, phir answer apne words mein practice karo.",
+      "hashtags": [
+        "#interviewtips",
+        "#freshers",
+        "#tellmeaboutyourself",
+        "#chatgptprompts"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only. Example intro on screen is a sample written for the Reel"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "INTRO"
+          ],
+          "reward": "*10 ready* intro answers"
+        },
+        "scenes": [
+          {
+            "voice": "Ye 60 second intro AI ne 1 prompt se likha.",
+            "voice_tts": "ये सिक्स्टी सेकंड इंट्रो एआई ने वन प्रॉम्प्ट से लिखा।",
+            "kicker": "Example",
+            "text": "\"I'm a *B.Com* fresher who built an *Excel* sales tracker...\""
+          },
+          {
+            "voice": "Secret sirf 4 details hain.",
+            "voice_tts": "सीक्रेट सिर्फ़ फ़ोर डिटेल्स हैं।",
+            "text": "Sirf *4 details*"
+          },
+          {
+            "voice": "Role, degree, ek project, aur do skills.",
+            "voice_tts": "रोल, डिग्री, एक प्रोजेक्ट, और दो स्किल्स।",
+            "text": "Role · Degree · *Project* · Skills"
+          },
+          {
+            "voice": "Phir likho: write a 60 second intro in simple English.",
+            "voice_tts": "फिर लिखो: राइट अ सिक्स्टी सेकंड इंट्रो इन सिंपल इंग्लिश।",
+            "kicker": "Copy this",
+            "text": "\"Write a *60-second intro* in simple English.\""
+          },
+          {
+            "voice": "Comment karo INTRO, 10 ready intros DM mein.",
+            "voice_tts": "कमेंट करो इंट्रो, टेन रेडी इंट्रोज़ डी एम में।",
+            "text": "Comment *INTRO*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "30-day SSC revision plan prompt",
+      "hook": "SSC aspirants, stop guessing. 30 din ka revision plan.",
+      "hook_formula": "#14 The Callout",
+      "search_terms": [
+        "SSC preparation",
+        "revision plan"
+      ],
+      "caption": "SSC preparation mein last 30 din sabse important hote hain. AI ko exam date, daily hours aur weak subjects batao.\n\nWeek-wise revision plan milega, har week ek mock test ke saath. Exam dates sirf official SSC website se confirm karo.",
+      "hashtags": [
+        "#sscpreparation",
+        "#ssccgl",
+        "#revisionplan",
+        "#studyplan"
+      ],
+      "sources": [
+        "https://gemini.google.com/",
+        "https://ssc.gov.in/"
+      ],
+      "fact_check": [
+        "No exam facts stated. Viewers told to confirm dates on ssc.gov.in"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "SSC"
+          ],
+          "reward": "*SSC* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "SSC aspirants, stop guessing. 30 din ka revision plan.",
+            "voice_tts": "एस एस सी एस्पिरेंट्स, स्टॉप गेसिंग। थर्टी दिन का रिवीज़न प्लान।",
+            "text": "SSC: *30-day* plan"
+          },
+          {
+            "voice": "Plan banane se pehle, AI ko teen cheezein batao.",
+            "voice_tts": "प्लान बनाने से पहले, एआई को तीन चीज़ें बताओ।",
+            "text": "AI ko *3 cheezein* do"
+          },
+          {
+            "voice": "Exam date, roz ke ghante, aur weak subjects.",
+            "voice_tts": "एग्ज़ाम डेट, रोज़ के घंटे, और वीक सब्जेक्ट्स।",
+            "text": "Date · Hours · *Weak subjects*"
+          },
+          {
+            "voice": "Phir maango: week-wise plan, har week ek mock test.",
+            "voice_tts": "फिर मांगो: वीक वाइज़ प्लान, हर वीक एक मॉक टेस्ट।",
+            "kicker": "Ask for",
+            "text": "Week-wise plan + *weekly mock*"
+          },
+          {
+            "voice": "Comment karo SSC, poora prompt pack DM mein.",
+            "voice_tts": "कमेंट करो एस एस सी, पूरा प्रॉम्प्ट पैक डी एम में।",
+            "text": "Comment *SSC*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "Why should we hire you answer in three lines",
+      "hook": "Why should we hire you? Answer sirf 3 lines.",
+      "hook_formula": "#16 The Verbatim Question",
+      "search_terms": [
+        "why should we hire you",
+        "HR interview questions"
+      ],
+      "caption": "Why should we hire you ka answer lamba nahi, specific hona chahiye: ek skill, ek proof, aur company ke liye value.\n\nHR interview questions ki practice ke liye AI ko job description aur apni details do. Jo sach hai wahi bolo.",
+      "hashtags": [
+        "#hrinterview",
+        "#interviewtips",
+        "#freshers",
+        "#placementprep"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only, no claims"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "PLACEMENT"
+          ],
+          "reward": "*Placement* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Why should we hire you? Answer sirf 3 lines.",
+            "voice_tts": "वाय शुड वी हायर यू? आंसर सिर्फ़ थ्री लाइन्स।",
+            "text": "*Why hire you?* 3 lines."
+          },
+          {
+            "voice": "Line 1: ek skill jo is job mein chahiye.",
+            "voice_tts": "लाइन वन: एक स्किल जो इस जॉब में चाहिए।",
+            "text": "1. *Ek skill*"
+          },
+          {
+            "voice": "Line 2: uska proof, ek project ya internship.",
+            "voice_tts": "लाइन टू: उसका प्रूफ़, एक प्रोजेक्ट या इंटर्नशिप।",
+            "text": "2. *Proof*"
+          },
+          {
+            "voice": "Line 3: company ke liye aap kya karoge.",
+            "voice_tts": "लाइन थ्री: कंपनी के लिए आप क्या करोगे।",
+            "text": "3. *Value* for company"
+          },
+          {
+            "voice": "AI ko job description do, aur ye 3 lines maango.",
+            "voice_tts": "एआई को जॉब डिस्क्रिप्शन दो, और ये थ्री लाइन्स मांगो।",
+            "kicker": "Copy this",
+            "text": "\"Use this *job description*. Write my answer in 3 lines.\""
+          },
+          {
+            "voice": "Comment karo PLACEMENT, HR prompts DM mein.",
+            "voice_tts": "कमेंट करो प्लेसमेंट, एच आर प्रॉम्प्ट्स डी एम में।",
+            "text": "Comment *PLACEMENT*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Galat vs Sahi Prompt",
+      "topic": "Resume bullet points for freshers galat vs sahi",
+      "hook": "Freshers, resume bullet aise likho. Galat vs sahi.",
+      "hook_formula": "#14 The Callout",
+      "search_terms": [
+        "resume for freshers",
+        "resume bullet points"
+      ],
+      "caption": "Resume for freshers mein \"worked on a project\" kuch nahi batata. Action verb, kaam aur result likho.\n\nAI se resume bullet points rewrite karao, lekin numbers sirf wahi daalo jo sach hain.",
+      "hashtags": [
+        "#resumetips",
+        "#freshers",
+        "#resume",
+        "#placementprep"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only. Example bullet uses a placeholder, no invented numbers"
+      ],
+      "spec": {
+        "style": "comparison",
+        "title": "Resume *bullet*",
+        "galat": "Worked on a sales project.",
+        "sahi": "Built an [Excel] sales tracker for [5] stores that cut weekly reporting time by [X hours].",
+        "verdict": "Verb + kaam + *result*",
+        "cta": {
+          "keywords": [
+            "PLACEMENT"
+          ],
+          "reward": "*Placement* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Freshers, resume bullet aise likho. Galat vs sahi.",
+            "voice_tts": "फ्रेशर्स, रिज़्यूमे बुलेट ऐसे लिखो। ग़लत वर्सेस सही।",
+            "reveal": "title"
+          },
+          {
+            "voice": "Galat: worked on a sales project.",
+            "voice_tts": "ग़लत: वर्क्ड ऑन अ सेल्स प्रोजेक्ट।",
+            "reveal": "galat"
+          },
+          {
+            "voice": "Isse recruiter ko pata hi nahi chalta aapne kya kiya.",
+            "voice_tts": "इससे रिक्रूटर को पता ही नहीं चलता आपने क्या किया।",
+            "reveal": "galat"
+          },
+          {
+            "voice": "Sahi: action verb, kaam, aur result. Number sirf sach wala.",
+            "voice_tts": "सही: एक्शन वर्ब, काम, और रिज़ल्ट। नंबर सिर्फ़ सच वाला।",
+            "reveal": "sahi"
+          },
+          {
+            "voice": "AI ko bolo: rewrite my bullet with a strong verb.",
+            "voice_tts": "एआई को बोलो: री राइट माई बुलेट विद अ स्ट्रॉन्ग वर्ब।",
+            "reveal": "verdict"
+          },
+          {
+            "voice": "Comment karo PLACEMENT, resume prompts DM mein.",
+            "voice_tts": "कमेंट करो प्लेसमेंट, रिज़्यूमे प्रॉम्प्ट्स डी एम में।",
+            "reveal": "verdict"
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Galat vs Sahi Prompt",
+      "topic": "What is your weakness interview answer",
+      "hook": "Stop saying my weakness is perfectionism.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "what is your weakness",
+        "interview questions and answers"
+      ],
+      "caption": "\"I am a perfectionist\" sabse common, aur sabse kam believable answer hai.\n\nWhat is your weakness ka honest answer: ek real weakness, aur aap use kaise improve kar rahe ho. Interview questions and answers ki practice AI ke saath karo.",
+      "hashtags": [
+        "#interviewtips",
+        "#hrinterview",
+        "#freshers",
+        "#interviewquestions"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Advice only, no claims or numbers"
+      ],
+      "spec": {
+        "style": "comparison",
+        "title": "Weakness *answer*",
+        "galat": "My weakness is that I am a perfectionist.",
+        "sahi": "I used to hesitate in public speaking, so I now present in every [class / team] meeting to improve.",
+        "verdict": "Real weakness + *fix*",
+        "cta": {
+          "keywords": [
+            "PLACEMENT"
+          ],
+          "reward": "*HR round* AI prompts"
+        },
+        "scenes": [
+          {
+            "voice": "Stop saying my weakness is perfectionism.",
+            "voice_tts": "स्टॉप सेइंग माई वीकनेस इज़ परफ़ेक्शनिज़्म।",
+            "reveal": "title"
+          },
+          {
+            "voice": "Ye answer har interviewer roz sunta hai.",
+            "voice_tts": "ये आंसर हर इंटरव्यूअर रोज़ सुनता है।",
+            "reveal": "galat"
+          },
+          {
+            "voice": "Sahi tareeka: ek real weakness batao.",
+            "voice_tts": "सही तरीका: एक रियल वीकनेस बताओ।",
+            "reveal": "sahi"
+          },
+          {
+            "voice": "Aur saath mein, aap use kaise fix kar rahe ho.",
+            "voice_tts": "और साथ में, आप उसे कैसे फ़िक्स कर रहे हो।",
+            "reveal": "sahi"
+          },
+          {
+            "voice": "Honest answer, perfectionism se zyada strong lagta hai.",
+            "voice_tts": "ऑनेस्ट आंसर, परफ़ेक्शनिज़्म से ज़्यादा स्ट्रॉन्ग लगता है।",
+            "reveal": "verdict"
+          },
+          {
+            "voice": "Comment karo PLACEMENT, HR prompts DM mein.",
+            "voice_tts": "कमेंट करो प्लेसमेंट, एच आर प्रॉम्प्ट्स डी एम में।",
+            "reveal": "verdict"
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "Daily seating arrangement puzzle practice with AI",
+      "hook": "Nobody tells you: AI roz naya seating puzzle dega.",
+      "hook_formula": "#3 Nobody Tells You",
+      "search_terms": [
+        "seating arrangement puzzle",
+        "bank exam preparation"
+      ],
+      "caption": "Bank exam preparation mein puzzles ki daily practice zaroori hai. AI se roz ek naya seating arrangement puzzle maango.\n\nPehle khud solve karo, phir step-by-step solution maango. AI galti kar sakta hai, isliye har step khud check karo.",
+      "hashtags": [
+        "#bankexam",
+        "#ibpspo",
+        "#reasoning",
+        "#puzzles"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only. Includes 'AI can make mistakes' caveat"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "BANK"
+          ],
+          "reward": "*Bank exam* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Nobody tells you: AI roz naya seating puzzle dega.",
+            "voice_tts": "नोबडी टेल्स यू: एआई रोज़ नया सीटिंग पज़ल देगा।",
+            "text": "Roz *naya puzzle*"
+          },
+          {
+            "voice": "Likho: give me one circular seating puzzle, bank prelims level.",
+            "voice_tts": "लिखो: गिव मी वन सर्कुलर सीटिंग पज़ल, बैंक प्रीलिम्स लेवल।",
+            "kicker": "Copy this",
+            "text": "\"One *circular seating* puzzle, prelims level.\""
+          },
+          {
+            "voice": "Pehle khud solve karo, timer laga ke.",
+            "voice_tts": "पहले ख़ुद सॉल्व करो, टाइमर लगा के।",
+            "text": "Khud solve. *Timer on.*"
+          },
+          {
+            "voice": "Phir likho: solution, step by step.",
+            "voice_tts": "फिर लिखो: सॉल्यूशन, स्टेप बाय स्टेप।",
+            "text": "Phir: *step by step*"
+          },
+          {
+            "voice": "Comment karo BANK, poora prompt pack DM mein.",
+            "voice_tts": "कमेंट करो बैंक, पूरा प्रॉम्प्ट पैक डी एम में।",
+            "text": "Comment *BANK*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "Mock test mistake analysis prompt",
+      "hook": "Stop just checking your score. Mistakes ko group karo.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "mock test analysis",
+        "SSC preparation"
+      ],
+      "caption": "Mock test analysis mein score se zyada important hai ki galtiyan kis type ki hain: concept, calculation ya silly mistake.\n\nAI ko apni galat questions do, woh group karke 3 din ka fix plan dega. SSC preparation aur bank exams dono mein kaam aata hai.",
+      "hashtags": [
+        "#mocktest",
+        "#sscpreparation",
+        "#bankexam",
+        "#examprep"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "SSC"
+          ],
+          "reward": "*SSC* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Stop just checking your score. Mistakes ko group karo.",
+            "voice_tts": "स्टॉप जस्ट चेकिंग योर स्कोर। मिस्टेक्स को ग्रुप करो।",
+            "text": "Score nahi, *mistakes*"
+          },
+          {
+            "voice": "Mock ke baad, saare galat questions copy karke AI ko do.",
+            "voice_tts": "मॉक के बाद, सारे ग़लत क्वेश्चन्स कॉपी करके एआई को दो।",
+            "text": "Galat questions *paste*"
+          },
+          {
+            "voice": "Likho: group my mistakes, concept, calculation, or silly.",
+            "voice_tts": "लिखो: ग्रुप माई मिस्टेक्स, कॉन्सेप्ट, कैलकुलेशन, ऑर सिली।",
+            "kicker": "Copy this",
+            "text": "\"Group my mistakes: *concept, calculation, silly*.\""
+          },
+          {
+            "voice": "Phir maango: 3 din ka fix plan.",
+            "voice_tts": "फिर मांगो: तीन दिन का फ़िक्स प्लान।",
+            "text": "*3-day* fix plan"
+          },
+          {
+            "voice": "Comment karo SSC, aur mistakes kam karo.",
+            "voice_tts": "कमेंट करो एस एस सी, और मिस्टेक्स कम करो।",
+            "text": "Comment *SSC*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "CAT reading comprehension practice passage with AI",
+      "hook": "Stop searching RC passages. AI 1 minute mein dega.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "CAT preparation",
+        "reading comprehension practice"
+      ],
+      "caption": "CAT preparation mein RC daily practice se hi improve hota hai. AI se apne pasand ke topic par passage aur 4 questions maango.\n\nReading comprehension practice ke baad wrong options ka reason bhi poochho. Solutions khud verify karo.",
+      "hashtags": [
+        "#cat2026",
+        "#catprep",
+        "#readingcomprehension",
+        "#mbaprep"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only. 'Under a minute' refers to AI response time; kept as '1 minute mein'"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "CAT"
+          ],
+          "reward": "*CAT* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Stop searching RC passages. AI 1 minute mein dega.",
+            "voice_tts": "स्टॉप सर्चिंग आर सी पैसेजेस। एआई वन मिनट में देगा।",
+            "text": "RC passage *instantly*"
+          },
+          {
+            "voice": "Likho: give me a 400 word passage on economics, CAT level.",
+            "voice_tts": "लिखो: गिव मी अ फ़ोर हंड्रेड वर्ड पैसेज ऑन इकोनॉमिक्स, कैट लेवल।",
+            "kicker": "Copy this",
+            "text": "\"*400-word* passage. CAT level.\""
+          },
+          {
+            "voice": "Saath mein 4 questions, answers chhupa ke.",
+            "voice_tts": "साथ में फ़ोर क्वेश्चन्स, आंसर्स छुपा के।",
+            "text": "4 questions, *answers hidden*"
+          },
+          {
+            "voice": "Galat hua? Poochho, ye option kyun galat hai.",
+            "voice_tts": "ग़लत हुआ? पूछो, ये ऑप्शन क्यों ग़लत है।",
+            "text": "Poochho: *kyun galat?*"
+          },
+          {
+            "voice": "Comment karo CAT, poora pack DM mein.",
+            "voice_tts": "कमेंट करो कैट, पूरा पैक डी एम में।",
+            "text": "Comment *CAT*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "UPSC mains answer writing feedback with AI",
+      "hook": "Nobody tells you: AI aapka mains answer check karega.",
+      "hook_formula": "#3 Nobody Tells You",
+      "search_terms": [
+        "UPSC answer writing",
+        "UPSC mains"
+      ],
+      "caption": "UPSC answer writing ki practice ke liye feedback chahiye. AI ko question, word limit aur apna answer do.\n\nStructure, examples aur missing dimensions par feedback maango. UPSC mains ke facts hamesha NCERT aur standard books se verify karo.",
+      "hashtags": [
+        "#upsc",
+        "#upscmains",
+        "#answerwriting",
+        "#upscpreparation"
+      ],
+      "sources": [
+        "https://gemini.google.com/",
+        "https://upsc.gov.in/"
+      ],
+      "fact_check": [
+        "Prompt technique only. Verify-facts caveat included"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "UPSC"
+          ],
+          "reward": "*UPSC* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Nobody tells you: AI aapka mains answer check karega.",
+            "voice_tts": "नोबडी टेल्स यू: एआई आपका मेन्स आंसर चेक करेगा।",
+            "text": "Mains answer *check*"
+          },
+          {
+            "voice": "Question, word limit, aur apna answer paste karo.",
+            "voice_tts": "क्वेश्चन, वर्ड लिमिट, और अपना आंसर पेस्ट करो।",
+            "text": "Question + *your answer*"
+          },
+          {
+            "voice": "Likho: review like a UPSC evaluator, score out of 10.",
+            "voice_tts": "लिखो: रिव्यू लाइक अ यू पी एस सी इवैल्युएटर, स्कोर आउट ऑफ़ टेन।",
+            "kicker": "Copy this",
+            "text": "\"Review like a *UPSC evaluator*. Score out of 10.\""
+          },
+          {
+            "voice": "Structure aur missing points dono milenge. Facts khud verify karo.",
+            "voice_tts": "स्ट्रक्चर और मिसिंग पॉइंट्स दोनों मिलेंगे। फ़ैक्ट्स ख़ुद वेरिफ़ाई करो।",
+            "text": "Structure + *missing points*"
+          },
+          {
+            "voice": "Comment karo UPSC, poora pack DM mein.",
+            "voice_tts": "कमेंट करो यू पी एस सी, पूरा पैक डी एम में।",
+            "text": "Comment *UPSC*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 6,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Galat vs Sahi Prompt",
+      "topic": "Explain your project in an interview in two minutes",
+      "hook": "Stop explaining your project like a story.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "project explanation in interview",
+        "interview tips for freshers"
+      ],
+      "caption": "Project explanation in interview ka simple structure: problem, aapka role, tech, aur result.\n\nInterview tips for freshers: 2 minute se zyada mat bolo, aur AI se 5 follow-up questions ki practice karo.",
+      "hashtags": [
+        "#interviewtips",
+        "#freshers",
+        "#placementprep",
+        "#techinterview"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Advice only, no claims"
+      ],
+      "spec": {
+        "style": "comparison",
+        "title": "Project *explain*",
+        "galat": "So first we thought of an idea, then we had a meeting, then...",
+        "sahi": "Problem: [ ]. My role: [ ]. Tech: [ ]. Result: [ ].",
+        "verdict": "4 parts. *2 minutes.*",
+        "cta": {
+          "keywords": [
+            "PLACEMENT"
+          ],
+          "reward": "*Placement* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Stop explaining your project like a story.",
+            "voice_tts": "स्टॉप एक्सप्लेनिंग योर प्रोजेक्ट लाइक अ स्टोरी।",
+            "reveal": "title"
+          },
+          {
+            "voice": "Pehle idea aaya, phir meeting hui. Interviewer bore ho gaya.",
+            "voice_tts": "पहले आइडिया आया, फिर मीटिंग हुई। इंटरव्यूअर बोर हो गया।",
+            "reveal": "galat"
+          },
+          {
+            "voice": "Sahi: problem, aapka role, tech, aur result.",
+            "voice_tts": "सही: प्रॉब्लम, आपका रोल, टेक, और रिज़ल्ट।",
+            "reveal": "sahi"
+          },
+          {
+            "voice": "AI ko details do, aur 2 minute ka version maango.",
+            "voice_tts": "एआई को डिटेल्स दो, और टू मिनट का वर्ज़न मांगो।",
+            "reveal": "verdict"
+          },
+          {
+            "voice": "Comment karo PLACEMENT, project prompt DM mein.",
+            "voice_tts": "कमेंट करो प्लेसमेंट, प्रोजेक्ट प्रॉम्प्ट डी एम में।",
+            "reveal": "verdict"
+          }
+        ]
+      }
+    },
+    {
+      "day": 6,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "Daily vocabulary quiz for competitive exam English",
+      "hook": "Stop memorising word lists. AI se vocab quiz lo.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "vocabulary for competitive exams",
+        "SSC English"
+      ],
+      "caption": "Vocabulary for competitive exams yaad karne ke liye list nahi, quiz kaam aata hai. AI se roz 15 words maango: meaning, Hindi meaning aur example.\n\nPhir mixed order mein quiz lo. SSC English aur bank exams dono ke liye.",
+      "hashtags": [
+        "#vocabulary",
+        "#sscenglish",
+        "#bankexam",
+        "#englishvocabulary"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "SSC"
+          ],
+          "reward": "*SSC* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Stop memorising word lists. AI se vocab quiz lo.",
+            "voice_tts": "स्टॉप मेमोराइज़िंग वर्ड लिस्ट्स। एआई से वोकैब क्विज़ लो।",
+            "text": "List nahi, *quiz*"
+          },
+          {
+            "voice": "Likho: give me 15 exam words with Hindi meaning.",
+            "voice_tts": "लिखो: गिव मी फ़िफ़्टीन एग्ज़ाम वर्ड्स विद हिंदी मीनिंग।",
+            "kicker": "Copy this",
+            "text": "\"*15 words* with Hindi meaning.\""
+          },
+          {
+            "voice": "Har word ka ek example sentence bhi maango.",
+            "voice_tts": "हर वर्ड का एक एग्ज़ाम्पल सेंटेंस भी मांगो।",
+            "text": "+ *example* sentence"
+          },
+          {
+            "voice": "Phir bolo: quiz me in mixed order.",
+            "voice_tts": "फिर बोलो: क्विज़ मी इन मिक्स्ड ऑर्डर।",
+            "text": "\"Quiz me in *mixed order*.\""
+          },
+          {
+            "voice": "Comment karo SSC, aur words yaad rakho.",
+            "voice_tts": "कमेंट करो एस एस सी, और वर्ड्स याद रखो।",
+            "text": "Comment *SSC*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 7,
+      "slot": "midday",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "30-second campus placement self introduction",
+      "hook": "Stop giving 3 minute intros. 30 second kaafi hain.",
+      "hook_formula": "#2 Negative Command",
+      "search_terms": [
+        "self introduction for interview",
+        "campus placement"
+      ],
+      "caption": "Campus placement mein self introduction for interview chhota aur clear hona chahiye: naam, branch, top 2 skills, best project.\n\nAI se 30 second ka version banao aur use apne words mein bolne ki practice karo.",
+      "hashtags": [
+        "#campusplacement",
+        "#selfintroduction",
+        "#interviewtips",
+        "#freshers"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Advice only, no claims"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "INTRO"
+          ],
+          "reward": "*10 ready* intro answers"
+        },
+        "scenes": [
+          {
+            "voice": "Stop giving 3 minute intros. 30 second kaafi hain.",
+            "voice_tts": "स्टॉप गिविंग थ्री मिनट इंट्रोज़। थर्टी सेकंड काफ़ी हैं।",
+            "text": "Intro: *30 seconds*"
+          },
+          {
+            "voice": "Naam, branch, aur top 2 skills.",
+            "voice_tts": "नाम, ब्रांच, और टॉप टू स्किल्स।",
+            "text": "Naam · Branch · *2 skills*"
+          },
+          {
+            "voice": "Phir ek best project, ek line mein.",
+            "voice_tts": "फिर एक बेस्ट प्रोजेक्ट, एक लाइन में।",
+            "text": "*1 project*, 1 line"
+          },
+          {
+            "voice": "AI ko bolo: make it 30 seconds, simple spoken English.",
+            "voice_tts": "एआई को बोलो: मेक इट थर्टी सेकंड्स, सिंपल स्पोकन इंग्लिश।",
+            "kicker": "Copy this",
+            "text": "\"Make it *30 seconds*. Simple spoken English.\""
+          },
+          {
+            "voice": "Comment karo INTRO, 10 ready intros DM mein.",
+            "voice_tts": "कमेंट करो इंट्रो, टेन रेडी इंट्रोज़ डी एम में।",
+            "text": "Comment *INTRO*"
+          }
+        ]
+      }
+    },
+    {
+      "day": 7,
+      "slot": "evening",
+      "type": "reel",
+      "series": "Prompt of the Day",
+      "topic": "Research the company before an interview in ten minutes",
+      "hook": "Nobody tells you: interviewer company ke baare mein poochega.",
+      "hook_formula": "#3 Nobody Tells You",
+      "search_terms": [
+        "interview preparation",
+        "questions to ask the interviewer"
+      ],
+      "caption": "Interview preparation ka ek step log skip karte hain: company research. AI se poochho ki kya research karna hai, aur end mein kaunse 3 smart questions poochne hain.\n\nQuestions to ask the interviewer ready rakho. Company ke facts hamesha unki official website se confirm karo.",
+      "hashtags": [
+        "#interviewpreparation",
+        "#interviewtips",
+        "#jobsearch",
+        "#freshers"
+      ],
+      "sources": [
+        "https://gemini.google.com/"
+      ],
+      "fact_check": [
+        "Prompt technique only. Viewers told to confirm company facts on official sites"
+      ],
+      "spec": {
+        "style": "kinetic",
+        "cta": {
+          "keywords": [
+            "PLACEMENT"
+          ],
+          "reward": "*Placement* AI prompt pack"
+        },
+        "scenes": [
+          {
+            "voice": "Nobody tells you: interviewer company ke baare mein poochega.",
+            "voice_tts": "नोबडी टेल्स यू: इंटरव्यूअर कंपनी के बारे में पूछेगा।",
+            "text": "Company ke baare mein *poochega*"
+          },
+          {
+            "voice": "10 minute ka research, AI ke saath.",
+            "voice_tts": "टेन मिनट का रिसर्च, एआई के साथ।",
+            "text": "*10-minute* research"
+          },
+          {
+            "voice": "Likho: what should I research about this company?",
+            "voice_tts": "लिखो: व्हाट शुड आई रिसर्च अबाउट दिस कंपनी?",
+            "kicker": "Copy this",
+            "text": "\"What should I *research* about [company]?\""
+          },
+          {
+            "voice": "Aur: give me 3 smart questions to ask at the end.",
+            "voice_tts": "और: गिव मी थ्री स्मार्ट क्वेश्चन्स टू आस्क एट द एंड।",
+            "text": "+ *3 smart questions*"
+          },
+          {
+            "voice": "Comment karo PLACEMENT, poora pack DM mein.",
+            "voice_tts": "कमेंट करो प्लेसमेंट, पूरा पैक डी एम में।",
+            "text": "Comment *PLACEMENT*"
+          }
+        ]
+      }
+    }
+  ]
+}

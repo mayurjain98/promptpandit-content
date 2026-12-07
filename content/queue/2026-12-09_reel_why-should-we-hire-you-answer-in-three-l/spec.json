@@ -1,0 +1,44 @@
+{
+  "style": "kinetic",
+  "cta": {
+    "keywords": [
+      "PLACEMENT"
+    ],
+    "reward": "*Placement* AI prompt pack"
+  },
+  "scenes": [
+    {
+      "voice": "Why should we hire you? Answer sirf 3 lines.",
+      "voice_tts": "वाय शुड वी हायर यू? आंसर सिर्फ़ थ्री लाइन्स।",
+      "text": "*Why hire you?* 3 lines."
+    },
+    {
+      "voice": "Line 1: ek skill jo is job mein chahiye.",
+      "voice_tts": "लाइन वन: एक स्किल जो इस जॉब में चाहिए।",
+      "text": "1. *Ek skill*"
+    },
+    {
+      "voice": "Line 2: uska proof, ek project ya internship.",
+      "voice_tts": "लाइन टू: उसका प्रूफ़, एक प्रोजेक्ट या इंटर्नशिप।",
+      "text": "2. *Proof*"
+    },
+    {
+      "voice": "Line 3: company ke liye aap kya karoge.",
+      "voice_tts": "लाइन थ्री: कंपनी के लिए आप क्या करोगे।",
+      "text": "3. *Value* for company"
+    },
+    {
+      "voice": "AI ko job description do, aur ye 3 lines maango.",
+      "voice_tts": "एआई को जॉब डिस्क्रिप्शन दो, और ये थ्री लाइन्स मांगो।",
+      "kicker": "Copy this",
+      "text": "\"Use this *job description*. Write my answer in 3 lines.\""
+    },
+    {
+      "voice": "Comment karo PLACEMENT, HR prompts DM mein.",
+      "voice_tts": "कमेंट करो प्लेसमेंट, एच आर प्रॉम्प्ट्स डी एम में।",
+      "text": "Comment *PLACEMENT*"
+    }
+  ],
+  "id": "2026-12-09_reel_why-should-we-hire-you-answer-in-three-l",
+  "series": "Prompt of the Day"
+}

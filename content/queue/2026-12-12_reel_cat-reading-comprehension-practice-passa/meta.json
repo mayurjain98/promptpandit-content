@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-12_reel_cat-reading-comprehension-practice-passa",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "CAT reading comprehension practice passage with AI",
+  "hook": "Stop searching RC passages. AI 1 minute mein dega.",
+  "caption": "REVIEW",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-12_reel_cat-reading-comprehension-practice-passa/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-12T13:00:00+05:30",
+  "publish_at_utc": "2026-12-12T07:30:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#2 Negative Command",
+  "keyword": "CAT",
+  "hook_score": 80.2,
+  "spoken_s": 12.0
+}

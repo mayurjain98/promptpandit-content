@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-14_reel_research-the-company-before-an-interview",
+  "type": "reel",
+  "series": "Prompt of the Day",
+  "topic": "Research the company before an interview in ten minutes",
+  "hook": "Nobody tells you: interviewer company ke baare mein poochega.",
+  "caption": "READY",
+  "sources": [
+    "https://gemini.google.com/"
+  ],
+  "files": [
+    "content/queue/2026-12-14_reel_research-the-company-before-an-interview/reel.mp4"
+  ],
+  "publish_at_ist": "2026-12-14T19:30:00+05:30",
+  "publish_at_utc": "2026-12-14T14:00:00+00:00",
+  "qa_passed": true,
+  "hook_formula": "#3 Nobody Tells You",
+  "keyword": "PLACEMENT",
+  "hook_score": 50.8,
+  "spoken_s": 12.0
+}

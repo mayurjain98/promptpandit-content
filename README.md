@@ -1,14 +1,20 @@
 # Prompt Pandit: automated Instagram content
 
-Zero-cost system for **@promptpandit.in**: 1 Reel + 1 carousel a day on AI tools and prompts for Indian students and job seekers.
+Zero-cost system for **@promptpandit.in**: 2 Reels a day (carousels paused until there are followers) on AI prompts and tools for Indian students and job seekers.
 Claude Code writes and renders the week on your Mac, and GitHub Actions publishes it, tracks insights and maintains the repo.
 
 ## Your weekly routine
 1. Open this folder in Claude Code and type `/weekly`.
-2. Review the summary table and sample Reels and slides; ask for any changes.
+2. Review the audit and the table (hook, formula, score, keyword); ask for any changes.
 3. Say **go**. Claude commits and pushes the week.
-4. Do nothing else: posts go out at 13:00 IST (Reel) and 19:30 IST (carousel).
+4. Do nothing else: Reels go out at 13:00 and 19:30 IST. Monthly: `/ig-viral` refreshes the hook research.
 5. To pause, add an empty `data/pause.flag` and push. Delete it to resume.
+
+## Craft skills
+`/weekly` uses the ig-* skill pack in `~/.claude/skills` (installed from github.com/Jakeschincariol/instagram-agent-skill):
+`/ig-reel` (hooks + beat sheet), `/ig-caption`, `/ig-human`, `/ig-audit`, `/ig-viral` (monthly Shorts research).
+Voice profile: `~/.claude/instagram/voice.md`. Hook evidence: `~/.claude/instagram/swipe.md`.
+`build_week.py` gates every Reel: hook score ≥ 50, hook ≤ 3 s, beats ≤ 4.5 s, one ask, search terms, 3–5 hashtags.
 
 ## How it works
 | When | Where | What |

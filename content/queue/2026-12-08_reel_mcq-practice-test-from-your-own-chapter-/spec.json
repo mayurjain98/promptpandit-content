@@ -1,0 +1,42 @@
+{
+  "style": "kinetic",
+  "cta": {
+    "keywords": [
+      "SSC",
+      "BANK",
+      "UPSC",
+      "CAT"
+    ],
+    "reward": "Apne exam ka *AI prompt pack*"
+  },
+  "scenes": [
+    {
+      "voice": "Stop making MCQs by hand. AI 10 MCQ bana dega.",
+      "voice_tts": "स्टॉप मेकिंग एम सी क्यूज़ बाय हैंड। एआई दस एम सी क्यू बना देगा।",
+      "text": "*10 MCQ*. Haath se nahi."
+    },
+    {
+      "voice": "Bas chapter ka text copy karke paste karo.",
+      "voice_tts": "बस चैप्टर का टेक्स्ट कॉपी करके पेस्ट करो।",
+      "text": "Chapter text *paste* karo"
+    },
+    {
+      "voice": "Phir likho: make 10 MCQs from this, answers at the end.",
+      "voice_tts": "फिर लिखो: मेक टेन एम सी क्यूज़ फ्रॉम दिस, आंसर्स एट द एंड।",
+      "kicker": "Copy this",
+      "text": "\"Make *10 MCQs* from this. Answers at the end.\""
+    },
+    {
+      "voice": "Pehle khud solve karo, phir answers dekho.",
+      "voice_tts": "पहले ख़ुद सॉल्व करो, फिर आंसर्स देखो।",
+      "text": "Pehle *solve*, phir check"
+    },
+    {
+      "voice": "Comment karo apna exam: SSC, Bank, UPSC ya CAT. Pack DM mein.",
+      "voice_tts": "कमेंट करो अपना एग्ज़ाम: एस एस सी, बैंक, यू पी एस सी या कैट। पैक डी एम में।",
+      "text": "Comment *apna exam*"
+    }
+  ],
+  "id": "2026-12-08_reel_mcq-practice-test-from-your-own-chapter-",
+  "series": "Prompt of the Day"
+}
