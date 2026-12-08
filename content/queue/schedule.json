@@ -19,11 +19,12 @@
       "publish_at_ist": "2026-12-08T19:30:00+05:30",
       "publish_at_utc": "2026-12-08T14:00:00+00:00",
       "files": [
-        "content/queue/2026-12-08_reel_60-second-interview-intro-for-freshers-f/reel.mp4"
+        "content/published/2026-12-08_reel_60-second-interview-intro-for-freshers-f/reel.mp4"
       ],
       "caption": "REVIEW",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/DgsLROhAToD/"
     },
     {
       "id": "2026-12-09_reel_30-day-ssc-revision-plan-prompt",
