@@ -86,7 +86,10 @@ def main() -> int:
     log = json.loads(LOG.read_text()) if LOG.exists() else {}
     now = datetime.now(timezone.utc)
     sent = 0
+    blocked = False   # set when DMs are switched off for the whole account
     for m in api("GET", f"{IG_ID}/media", params={"fields": "id,timestamp", "limit": 30})["data"]:
+        if blocked:
+            break
         if now - datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") > WINDOW:
             continue
         for c in paged(f"{m['id']}/comments", fields="id,text,username,timestamp", limit=50):
@@ -120,6 +123,15 @@ def main() -> int:
                 entry["dm"] = "error"
                 entry["error"] = str(e)[:300]
                 print(f"  DM failed: {e}")
+                if "disabled access" in str(e):
+                    # Account-wide setting ("Allow access to messages" is off), not a
+                    # problem with this comment: don't use up its tries, and stop this
+                    # run. Once the setting is on, the next run sends it.
+                    entry["tries"] -= 1
+                    log[c["id"]] = entry
+                    print("  Turn on Allow access to messages in the Instagram app.")
+                    blocked = True
+                    break
             if entry["dm"] == "sent" and not entry.get("replied"):
                 try:
                     api("POST", f"{c['id']}/replies", params={"message": r["public_reply"]})
