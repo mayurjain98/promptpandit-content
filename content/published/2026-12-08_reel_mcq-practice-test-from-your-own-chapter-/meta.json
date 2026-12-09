@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "MCQ practice test from your own chapter text",
   "hook": "Stop making MCQs by hand. AI 10 MCQ bana dega.",
-  "caption": "READY",
+  "caption": "Comment SSC / BANK / UPSC / CAT karo, Apne exam ka AI prompt pack DM mein free milega.\n\nChapter ka text copy karo, AI ko do, aur 10 MCQ ka test lo. Answers baad mein maango, taaki khud check kar sako.\n\nMCQ practice aur exam preparation ke liye ye prompt SSC, Bank, UPSC aur CAT sab mein kaam aata hai. AI galti kar sakta hai, answers book se verify karo.\n\n#mcqpractice #examprep #sscexam #chatgptprompts",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#2 Negative Command",
   "keyword": "SSC,BANK,UPSC,CAT",
   "hook_score": 80.2,
-  "spoken_s": 13.71
+  "spoken_s": 13.71,
+  "caption_verdict": "READY"
 }

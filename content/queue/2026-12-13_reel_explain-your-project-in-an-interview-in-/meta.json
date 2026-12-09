@@ -4,7 +4,7 @@
   "series": "Galat vs Sahi Prompt",
   "topic": "Explain your project in an interview in two minutes",
   "hook": "Stop explaining your project like a story.",
-  "caption": "READY",
+  "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nProject explanation in interview ka simple structure: problem, aapka role, tech, aur result.\n\nInterview tips for freshers: 2 minute se zyada mat bolo, aur AI se 5 follow-up questions ki practice karo.\n\n#interviewtips #freshers #placementprep #techinterview",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#2 Negative Command",
   "keyword": "PLACEMENT",
   "hook_score": 52.2,
-  "spoken_s": 11.71
+  "spoken_s": 11.71,
+  "caption_verdict": "READY"
 }

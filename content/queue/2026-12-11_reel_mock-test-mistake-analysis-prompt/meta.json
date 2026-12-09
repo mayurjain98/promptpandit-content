@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "Mock test mistake analysis prompt",
   "hook": "Stop just checking your score. Mistakes ko group karo.",
-  "caption": "REVIEW",
+  "caption": "Comment SSC karo, SSC AI prompt pack DM mein free milega.\n\nMock test analysis mein score se zyada important hai ki galtiyan kis type ki hain: concept, calculation ya silly mistake.\n\nAI ko apni galat questions do, woh group karke 3 din ka fix plan dega. SSC preparation aur bank exams dono mein kaam aata hai.\n\n#mocktest #sscpreparation #bankexam #examprep",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#2 Negative Command",
   "keyword": "SSC",
   "hook_score": 87.0,
-  "spoken_s": 12.0
+  "spoken_s": 12.0,
+  "caption_verdict": "REVIEW"
 }

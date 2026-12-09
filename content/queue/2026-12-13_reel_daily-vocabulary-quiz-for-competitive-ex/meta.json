@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "Daily vocabulary quiz for competitive exam English",
   "hook": "Stop memorising word lists. AI se vocab quiz lo.",
-  "caption": "REVIEW",
+  "caption": "Comment SSC karo, SSC AI prompt pack DM mein free milega.\n\nVocabulary for competitive exams yaad karne ke liye list nahi, quiz kaam aata hai. AI se roz 15 words maango: meaning, Hindi meaning aur example.\n\nPhir mixed order mein quiz lo. SSC English aur bank exams dono ke liye.\n\n#vocabulary #sscenglish #bankexam #englishvocabulary",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#2 Negative Command",
   "keyword": "SSC",
   "hook_score": 51.0,
-  "spoken_s": 11.43
+  "spoken_s": 11.43,
+  "caption_verdict": "REVIEW"
 }

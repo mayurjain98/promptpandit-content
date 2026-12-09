@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "CAT reading comprehension practice passage with AI",
   "hook": "Stop searching RC passages. AI 1 minute mein dega.",
-  "caption": "REVIEW",
+  "caption": "Comment CAT karo, CAT AI prompt pack DM mein free milega.\n\nCAT preparation mein RC daily practice se hi improve hota hai. AI se apne pasand ke topic par passage aur 4 questions maango.\n\nReading comprehension practice ke baad wrong options ka reason bhi poochho. Solutions khud verify karo.\n\n#cat2026 #catprep #readingcomprehension #mbaprep",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#2 Negative Command",
   "keyword": "CAT",
   "hook_score": 80.2,
-  "spoken_s": 12.0
+  "spoken_s": 12.0,
+  "caption_verdict": "REVIEW"
 }

@@ -99,7 +99,7 @@ def quality(it: dict) -> tuple:
     cap = _tool("ig-caption/caption.py", ["-", "--keywords", ",".join(it.get("search_terms", []))],
                 full_caption(it))
     if cap:
-        m["caption"] = cap["verdict"]
+        m["caption_verdict"] = cap["verdict"]   # NOT "caption": that key is the real caption in meta.json
         # The linter reads "tell me ..." as a question to the viewer, which misfires on
         # the search phrase "tell me about yourself". Our captions never contain "?",
         # so count that ask only when there really is a question mark.

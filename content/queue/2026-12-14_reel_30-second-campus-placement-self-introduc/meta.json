@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "30-second campus placement self introduction",
   "hook": "Stop giving 3 minute intros. 30 second kaafi hain.",
-  "caption": "READY",
+  "caption": "Comment INTRO karo, 10 ready intro answers DM mein free milega.\n\nCampus placement mein self introduction for interview chhota aur clear hona chahiye: naam, branch, top 2 skills, best project.\n\nAI se 30 second ka version banao aur use apne words mein bolne ki practice karo.\n\n#campusplacement #selfintroduction #interviewtips #freshers",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#2 Negative Command",
   "keyword": "INTRO",
   "hook_score": 83.2,
-  "spoken_s": 11.43
+  "spoken_s": 11.43,
+  "caption_verdict": "READY"
 }

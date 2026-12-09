@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "Research the company before an interview in ten minutes",
   "hook": "Nobody tells you: interviewer company ke baare mein poochega.",
-  "caption": "READY",
+  "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nInterview preparation ka ek step log skip karte hain: company research. AI se poochho ki kya research karna hai, aur end mein kaunse 3 smart questions poochne hain.\n\nQuestions to ask the interviewer ready rakho. Company ke facts hamesha unki official website se confirm karo.\n\n#interviewpreparation #interviewtips #jobsearch #freshers",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#3 Nobody Tells You",
   "keyword": "PLACEMENT",
   "hook_score": 50.8,
-  "spoken_s": 12.0
+  "spoken_s": 12.0,
+  "caption_verdict": "READY"
 }

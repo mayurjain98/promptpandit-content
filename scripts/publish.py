@@ -52,6 +52,7 @@ TOKEN = os.getenv("IG_ACCESS_TOKEN", "")
 IG_ID = os.getenv("IG_USER_ID", "")
 MEDIA_BASE = CONFIG["media"]["raw_base"].rstrip("/")
 MAX_PER_RUN = 2
+MIN_CAPTION = 40   # chars; anything shorter is a broken caption, not a real one
 OVERDUE_AFTER = timedelta(hours=2)
 
 
@@ -102,8 +103,10 @@ def wait_finished(container_id: str, timeout_s=600):
 def latest_post_matching(caption: str):
     """Used after an uncertain publish call: did it actually go live?"""
     media = call("GET", f"{IG_ID}/media", fields="id,caption,permalink,timestamp", limit=5)["data"]
-    head = caption[:80]
-    return next((m for m in media if (m.get("caption") or "").startswith(head)), None)
+    # Whole-caption match. Captions share their first line (the keyword ask), so a
+    # prefix match wrongly treated a new post as already live (9 Dec 2026).
+    want = caption.strip()
+    return next((m for m in media if (m.get("caption") or "").strip() == want), None)
 
 
 def publish_container(container_id: str, caption: str) -> dict:
@@ -233,6 +236,13 @@ def main():
     for item in due[:MAX_PER_RUN]:
         if item["id"] in done:
             print(f"{item['id']}: already published, skipping.")
+            continue
+        if len(item.get("caption", "").strip()) < MIN_CAPTION:
+            # Safety net: on 8 Dec two Reels went out captioned "READY"/"REVIEW".
+            print(f"{item['id']}: caption looks wrong ({item.get('caption')!r}); not posting.")
+            open_issue(f"Caption looks wrong: {item['id']}",
+                       f"Caption is {item.get('caption')!r}. Fix schedule.json; the post was held.")
+            failures += 1
             continue
         if not item.get("qa_passed", False):
             print(f"{item['id']}: QA did not pass, skipping.")

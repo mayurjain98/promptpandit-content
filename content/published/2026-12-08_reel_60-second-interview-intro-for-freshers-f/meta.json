@@ -4,7 +4,7 @@
   "series": "Prompt of the Day",
   "topic": "60-second interview intro for freshers from one prompt",
   "hook": "Ye 60 second intro AI ne 1 prompt se likha.",
-  "caption": "REVIEW",
+  "caption": "Comment INTRO karo, 10 ready intro answers DM mein free milega.\n\nTell me about yourself ka answer 60 second ka hona chahiye: role, degree, ek project, do skills.\n\nInterview intro for freshers banane ke liye AI ko ye 4 details do, phir answer apne words mein practice karo.\n\n#interviewtips #freshers #tellmeaboutyourself #chatgptprompts",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -17,5 +17,6 @@
   "hook_formula": "#24 The Reveal",
   "keyword": "INTRO",
   "hook_score": 50.6,
-  "spoken_s": 11.43
+  "spoken_s": 11.43,
+  "caption_verdict": "REVIEW"
 }
