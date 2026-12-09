@@ -32,11 +32,12 @@
       "publish_at_ist": "2026-12-09T13:00:00+05:30",
       "publish_at_utc": "2026-12-09T07:30:00+00:00",
       "files": [
-        "content/queue/2026-12-09_reel_30-day-ssc-revision-plan-prompt/reel.mp4"
+        "content/published/2026-12-09_reel_30-day-ssc-revision-plan-prompt/reel.mp4"
       ],
       "caption": "Comment SSC karo, SSC AI prompt pack DM mein free milega.\n\nSSC preparation mein last 30 din sabse important hote hain. AI ko exam date, daily hours aur weak subjects batao.\n\nWeek-wise revision plan milega, har week ek mock test ke saath. Exam dates sirf official SSC website se confirm karo.\n\n#sscpreparation #ssccgl #revisionplan #studyplan",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/DgulvyiPLDw/"
     },
     {
       "id": "2026-12-09_reel_why-should-we-hire-you-answer-in-three-l",
