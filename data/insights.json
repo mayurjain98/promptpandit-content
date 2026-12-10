@@ -391,6 +391,18 @@
           "ig_reels_avg_watch_time": 3790,
           "fetched_at": "2026-12-03T19:47:25.585029+00:00",
           "age_hours": 39.4
+        },
+        "7d": {
+          "reach": 107,
+          "views": 126,
+          "likes": 2,
+          "comments": 0,
+          "saved": 1,
+          "shares": 1,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 3857,
+          "fetched_at": "2026-12-10T07:47:05.481660+00:00",
+          "age_hours": 195.4
         }
       }
     },
@@ -416,6 +428,19 @@
           "profile_visits": 1,
           "fetched_at": "2026-12-03T19:47:25.585029+00:00",
           "age_hours": 39.4
+        },
+        "7d": {
+          "reach": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "follows": 0,
+          "profile_visits": 1,
+          "fetched_at": "2026-12-10T07:47:05.481660+00:00",
+          "age_hours": 195.4
         }
       }
     },
@@ -477,7 +502,20 @@
       "topic": "MCQ practice test from your own chapter text",
       "hook": "Stop making MCQs by hand. AI 10 MCQ bana dega.",
       "style": "kinetic",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 107,
+          "views": 126,
+          "likes": 3,
+          "comments": 1,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 2740,
+          "fetched_at": "2026-12-10T07:47:05.481660+00:00",
+          "age_hours": 48.1
+        }
+      }
     },
     "2026-12-08_reel_60-second-interview-intro-for-freshers-f": {
       "media_id": "18134750590829821",
@@ -488,8 +526,54 @@
       "topic": "60-second interview intro for freshers from one prompt",
       "hook": "Ye 60 second intro AI ne 1 prompt se likha.",
       "style": "kinetic",
+      "snapshots": {
+        "24h": {
+          "reach": 23,
+          "views": 27,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 980,
+          "fetched_at": "2026-12-10T07:47:05.481660+00:00",
+          "age_hours": 41.7
+        }
+      }
+    },
+    "2026-12-09_reel_30-day-ssc-revision-plan-prompt": {
+      "media_id": "18203060407386435",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/DgulvyiPLDw/",
+      "published_at": "2026-12-09T12:34:46.002604+00:00",
+      "series": "Prompt of the Day",
+      "topic": "30-day SSC revision plan prompt",
+      "hook": "SSC aspirants, stop guessing. 30 din ka revision plan.",
+      "style": "kinetic",
+      "snapshots": {}
+    },
+    "2026-12-09_reel_why-should-we-hire-you-answer-in-three-l": {
+      "media_id": "18094180691702696",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/Dgu2O1WR-bC/",
+      "published_at": "2026-12-09T14:58:56.252496+00:00",
+      "series": "Prompt of the Day",
+      "topic": "Why should we hire you answer in three lines",
+      "hook": "Why should we hire you? Answer sirf 3 lines.",
+      "style": "kinetic",
+      "snapshots": {}
+    },
+    "2026-12-10_reel_resume-bullet-points-for-freshers-galat-": {
+      "media_id": "17920432107547573",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/DgwpDPcipk2/",
+      "published_at": "2026-12-10T07:42:16.465120+00:00",
+      "series": "Galat vs Sahi Prompt",
+      "topic": "Resume bullet points for freshers galat vs sahi",
+      "hook": "Freshers, resume bullet aise likho. Galat vs sahi.",
+      "style": "comparison",
       "snapshots": {}
     }
   },
-  "updated_at": "2026-12-09T03:51:53.275687+00:00"
+  "updated_at": "2026-12-10T07:47:05.481660+00:00"
 }
