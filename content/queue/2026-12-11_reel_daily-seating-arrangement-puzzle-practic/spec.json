@@ -1,39 +1,27 @@
 {
-  "style": "kinetic",
+  "style": "chat_demo",
+  "hook": "Stop buying puzzle books. *Ask AI*",
+  "sub": "Bank exam reasoning · roz naya puzzle",
+  "prompt": "Give me 1 seating arrangement puzzle, SBI PO level. 5 people in a row. Don't show the answer until I reply.",
+  "answer": [
+    "**Puzzle:** A, B, C, D and E sit in a row, facing north.",
+    "1. C sits exactly in the middle.",
+    "2. B sits immediately right of C.",
+    "3. A sits at one of the ends.",
+    "4. A is not a neighbour of B.",
+    "5. D is not a neighbour of C.",
+    "",
+    "==Q1.== Who sits at the right end?",
+    "==Q2.== Who sits second from the left?",
+    "",
+    "Reply with your answers, I'll check them."
+  ],
   "cta": {
     "keywords": [
       "BANK"
     ],
     "reward": "*Bank exam* AI prompt pack"
   },
-  "scenes": [
-    {
-      "voice": "Nobody tells you: AI roz naya seating puzzle dega.",
-      "voice_tts": "नोबडी टेल्स यू: एआई रोज़ नया सीटिंग पज़ल देगा।",
-      "text": "Roz *naya puzzle*"
-    },
-    {
-      "voice": "Likho: give me one circular seating puzzle, bank prelims level.",
-      "voice_tts": "लिखो: गिव मी वन सर्कुलर सीटिंग पज़ल, बैंक प्रीलिम्स लेवल।",
-      "kicker": "Copy this",
-      "text": "\"One *circular seating* puzzle, prelims level.\""
-    },
-    {
-      "voice": "Pehle khud solve karo, timer laga ke.",
-      "voice_tts": "पहले ख़ुद सॉल्व करो, टाइमर लगा के।",
-      "text": "Khud solve. *Timer on.*"
-    },
-    {
-      "voice": "Phir likho: solution, step by step.",
-      "voice_tts": "फिर लिखो: सॉल्यूशन, स्टेप बाय स्टेप।",
-      "text": "Phir: *step by step*"
-    },
-    {
-      "voice": "Comment karo BANK, poora prompt pack DM mein.",
-      "voice_tts": "कमेंट करो बैंक, पूरा प्रॉम्प्ट पैक डी एम में।",
-      "text": "Comment *BANK*"
-    }
-  ],
   "id": "2026-12-11_reel_daily-seating-arrangement-puzzle-practic",
   "series": "Prompt of the Day"
 }

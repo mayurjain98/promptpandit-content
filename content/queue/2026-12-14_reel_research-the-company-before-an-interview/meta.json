@@ -3,8 +3,8 @@
   "type": "reel",
   "series": "Prompt of the Day",
   "topic": "Research the company before an interview in ten minutes",
-  "hook": "Nobody tells you: interviewer company ke baare mein poochega.",
-  "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nInterview preparation ka ek step log skip karte hain: company research. AI se poochho ki kya research karna hai, aur end mein kaunse 3 smart questions poochne hain.\n\nQuestions to ask the interviewer ready rakho. Company ke facts hamesha unki official website se confirm karo.\n\n#interviewpreparation #interviewtips #jobsearch #freshers",
+  "hook": "Nobody tells you to *research the company*",
+  "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nInterview preparation 10 minute mein: company ki website se 3 cheezein padho.\n\nQuestions to ask the interviewer pehle se ready rakho, isse interest dikhta hai. [Company] ki jagah asli naam daalo.\n\nPrompt (copy karo):\nI have an interview at [Company] for a Software Trainee role. Make a 10-minute research checklist: what to read on their website, and 3 smart questions I can ask the interviewer.\n\n#interviewpreparation #interviewtips #jobsearch #freshers",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -16,7 +16,6 @@
   "qa_passed": true,
   "hook_formula": "#3 Nobody Tells You",
   "keyword": "PLACEMENT",
-  "hook_score": 50.8,
-  "spoken_s": 12.0,
+  "hook_score": 52.2,
   "caption_verdict": "READY"
 }

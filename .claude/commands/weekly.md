@@ -34,11 +34,21 @@ Apply these findings in steps 2-3. If a formula keeps losing, drop it this week.
 - 14 Reel topics, none already in history.json (`build_week.py` rejects repeats).
 - Favour what the audit and swipe.md say works. Lean on interview, job and exam topics.
 - Every Reel needs a comment keyword with a real reward in `content/rewards/rewards.json`: INTRO, SSC, BANK, UPSC, CAT or PLACEMENT. A new keyword is allowed only if you write its reward page first (original prompt pack, `[placeholders]`, no made-up stats), then run `scripts/build_rewards.py` and include it in the review.
-- Styles: mostly `kinetic` and `comparison`. `tool_demo` only for a tool whose official site renders well (it had the weakest watch time). Skip gamma.app, quillbot.com and canva.com (bot walls).
+- Style: **`chat_demo` by default** (8 s, no voice, music only, loops; from 11 Dec 2026). The voiced styles (`kinetic`, `comparison`, `tool_demo`) held viewers for only 1.5-4 s of 15-20 s and every Reel stalled at ~100 reach. Use a voiced style only as a deliberate test, and say so in the review. Skip gamma.app, quillbot.com and canva.com (bot walls).
+- Pick topics where the AI's answer is the hook: something visual and useful in ~100 words (a puzzle, a quiz, a plan, a ready answer). Not "how AI works" topics.
 - Week start = tomorrow, unless the queue already covers those dates.
 
 ## 3. Write each Reel through the gate (/ig-reel)
-For every Reel:
+
+### chat_demo Reels (default)
+Fields in `spec`: `style: "chat_demo"`, `hook` (same as the item's `hook`; `*word*` = lime), `sub` (small Hinglish line under the hook), `prompt` (English, ≤ 260 chars, no "?"), `answer` (list of lines; `**bold**`, `==lime==`, "" = blank line), `cta`.
+1. **Hook**: on-screen, ≤ 42 characters, readable in one glance. Three options from different formulas, scored ≥ 50 with `hookscore.py` (as below). Vary the formulas: no more than 3 "Stop ..." hooks a week.
+2. **Prompt**: what the student would really type, with their details (exam, role, skills). `[placeholders]` where they must put their own.
+3. **Answer**: 30-120 words of **real, correct output**. Solve every puzzle and quiz yourself and check it has exactly one right answer. No invented stats or results: use `[Add your real result]` instead. The window is labelled "Example output"; never say which AI app produced it.
+4. **Caption**: as in step 7 below. `build_week.py` adds the full prompt under "Prompt (copy karo):", so don't repeat it.
+
+### Voiced Reels (tests only)
+For every voiced Reel:
 1. **Three hooks, three different formulas** from `~/.claude/skills/ig-reel/hooks.json`, preferring the ones over-indexing in swipe.md (Reveal/result-first, Callout, Cold-open how-to, Nobody-tells-you, Numbered + free).
    - The payload goes in the first 3 words.
    - Never open with filler or a greeting.
@@ -67,7 +77,7 @@ Plan file `content/plan/week_<YYYY-MM-DD>.json`:
  "items": [{"day": 1, "slot": "midday" | "evening", "type": "reel", "series": "...", "topic": "...",
             "hook": "<scene 1 voice>", "hook_formula": "#2 Negative Command",
             "search_terms": ["...", "..."], "caption": "...", "hashtags": ["#..."], "sources": ["https://..."],
-            "fact_check": ["claim -> url"], "spec": {"style": "kinetic", "cta": {...}, "scenes": [...]}}]}
+            "fact_check": ["claim -> url"], "spec": {"style": "chat_demo", "hook": "...", "sub": "...", "prompt": "...", "answer": ["..."], "cta": {...}}}]}
 ```
 Series (rotate): Prompt of the Day, Pandit ji ka Tool, Galat vs Sahi Prompt.
 

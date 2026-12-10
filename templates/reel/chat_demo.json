@@ -1,0 +1,12 @@
+{
+  "_comment": "Short no-voice chat demo. Times in seconds. 8 s = one bar-aligned loop of the music.",
+  "fps": 30,
+  "no_voice": true,
+  "total": 8.0,
+  "type_start": 0.55,
+  "type_end": 5.2,
+  "cta_start": 5.5,
+  "music_dir": "chat",
+  "music_lufs": -14,
+  "crf": 16
+}

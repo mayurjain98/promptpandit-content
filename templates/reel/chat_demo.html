@@ -1,0 +1,171 @@
+<!doctype html>
+<!--
+  Reel style: CHAT DEMO (short, no voice, loops)
+  ~8 s: big hook on top from frame 1, a chat window with the prompt already
+  sent, the AI's answer streams in, then the keyword CTA slides up.
+  The chat window is our own design (not a copy of any AI app's UI).
+
+  Spec: {
+    style: "chat_demo",
+    hook: "Roz 1 naya *seating puzzle*",      big headline, *word* = lime
+    sub: "Bank exam practice · AI se",         small line under the hook (optional)
+    prompt: "Give me one seating ...",         the user's message (English)
+    answer: ["line", "**bold line**", ""],     the AI's real reply, one entry per line
+    cta: { keywords: ["BANK"], reward: "Bank prompt pack" }
+  }
+  Timing (tl): { fps, total, typeStart, typeEnd, ctaStart }
+-->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand/brand.css">
+<style>
+  body { width: 1080px; height: 1920px; overflow: hidden; }
+  .canvas { width: 1080px; height: 1920px; }
+  .spot { position: absolute; width: 1500px; height: 1500px; left: -210px; top: 80px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(60,60,60,.85) 0%, rgba(30,30,30,.45) 40%, rgba(0,0,0,0) 70%); }
+
+  /* Hook: top of the safe zone, readable at a glance. */
+  .hook { position: absolute; left: 60px; right: 60px; top: 205px; text-align: center; z-index: 20; }
+  .hook h1 { line-height: 1.06; text-shadow: 0 6px 24px rgba(0,0,0,.7); }
+  .hook .sub { margin-top: 22px; font: 600 38px "Poppins"; color: var(--muted); }
+
+  /* Chat window */
+  .chat { position: absolute; left: 56px; right: 56px; top: 520px; height: 900px; z-index: 10;
+          border-radius: 46px; overflow: hidden;
+          background: linear-gradient(180deg, rgba(30,30,30,.96), rgba(16,16,16,.97));
+          border: 1px solid rgba(255,255,255,.09);
+          box-shadow: 0 40px 90px rgba(0,0,0,.75), 0 0 0 1px rgba(0,0,0,.6), 0 0 120px rgba(198,255,0,.06);
+          transform-origin: 50% 0; }
+  .bar { height: 104px; display: flex; align-items: center; gap: 22px; padding: 0 40px;
+         border-bottom: 1px solid rgba(255,255,255,.07); background: rgba(255,255,255,.025); }
+  .bar .av { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center;
+             background: var(--lime-grad); color: #0b0b0b; font: 700 26px "Poppins"; box-shadow: var(--glow); }
+  .bar .name { font: 700 36px "Poppins"; }
+  .bar .tag { margin-left: auto; font: 600 26px "Inter"; color: var(--muted); padding: 10px 20px;
+              border: 1px solid rgba(255,255,255,.14); border-radius: 999px; }
+
+  .body { position: absolute; top: 104px; left: 0; right: 0; bottom: 0; padding: 34px 40px 40px; overflow: hidden;
+          /* soft fade at the top so scrolled-away lines don't show half-cut */
+          -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 46px); }
+  .hook .lime { white-space: nowrap; }
+  .inner { will-change: transform; }
+
+  .me { display: flex; justify-content: flex-end; margin-bottom: 34px; }
+  .me .bubble { max-width: 88%; padding: 26px 32px; border-radius: 34px 34px 10px 34px;
+                background: linear-gradient(180deg, rgba(198,255,0,.20), rgba(143,196,0,.14));
+                border: 1px solid rgba(198,255,0,.38);
+                font: 500 35px/1.38 "Inter"; color: #f4f8e8; }
+
+  .ai { display: flex; gap: 20px; align-items: flex-start; }
+  .ai .av { flex: none; width: 50px; height: 50px; border-radius: 50%; margin-top: 4px; display: grid; place-items: center;
+            background: #2b2b2b; border: 1px solid rgba(198,255,0,.5); color: var(--lime-mid); font: 700 22px "Poppins"; }
+  .ai .text { flex: 1; font: 450 37px/1.42 "Inter"; color: #eaeaea; }
+  .ai .text p { min-height: 1.42em; }
+  .ai .text b { font-weight: 700; color: #fff; }
+  .ai .text .hl { color: var(--lime-mid); font-weight: 700; }
+  .cursor { display: inline-block; width: 18px; height: 38px; margin-left: 4px; vertical-align: -6px;
+            background: var(--lime-mid); border-radius: 4px; box-shadow: var(--glow); }
+  .dots span { display: inline-block; width: 16px; height: 16px; margin: 14px 6px 0 0; border-radius: 50%; background: #9a9a9a; }
+
+  /* CTA card: slides up over the lower chat, kept clear of the right-hand buttons. */
+  .cta { position: absolute; left: 56px; right: 200px; top: 1200px; z-index: 30; padding: 30px 40px 32px;
+         border-radius: 38px; color: #0b0b0b; background: var(--lime-grad);
+         box-shadow: 0 30px 70px rgba(0,0,0,.7), 0 0 90px rgba(198,255,0,.35), inset 0 3px 0 rgba(255,255,255,.6);
+         opacity: 0; }
+  .cta .big { font: 700 64px/1.05 "Poppins"; letter-spacing: -.01em; }
+  .cta .big b { font-weight: 700; padding: 0 14px; border-radius: 16px; background: #0b0b0b; color: var(--lime-mid); }
+  .cta .small { margin-top: 14px; font: 600 33px/1.3 "Poppins"; color: #1d2600; }
+
+  .handle { position: absolute; left: 0; right: 0; top: 1450px; text-align: center; z-index: 20;
+            font: 600 34px "Poppins"; color: rgba(255,255,255,.55); }
+  .wm { position: absolute; right: 44px; bottom: 300px; width: 64px; opacity: .9; z-index: 20; }
+</style></head>
+<body><div class="canvas" id="reel">
+  <div class="spot"></div>
+  <div class="hook"><h1 id="hook"></h1><div class="sub" id="sub"></div></div>
+  <div class="chat" id="chat">
+    <div class="bar"><div class="av">AI</div><div class="name">AI Chat</div><div class="tag">Example output</div></div>
+    <div class="body" id="body"><div class="inner" id="inner">
+      <div class="me"><div class="bubble" id="prompt"></div></div>
+      <div class="ai"><div class="av">AI</div><div class="text" id="answer"></div></div>
+    </div></div>
+  </div>
+  <div class="cta" id="cta"><div class="big" id="ctaBig"></div><div class="small" id="ctaSmall"></div></div>
+  <div class="handle">@promptpandit.in</div>
+  <img class="wm" src="../brand/watermark_trimmed.png">
+</div>
+<script>
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const prog = (t, start, dur) => clamp((t - start) / dur);
+const easeOut = x => 1 - Math.pow(1 - clamp(x), 3);
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// *word* -> lime glossy text (hook)
+const limeFmt = s => esc(s).replace(/\*([^*]+)\*/g, '<span class="lime">$1</span>');
+// **bold**, ==highlight== inside the answer
+const ansFmt = s => esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/==([^=]+)==/g, '<span class="hl">$1</span>');
+
+let S, TL, WORDS = [], N = 0;
+
+window.setup = (spec, tl) => {
+  S = spec; TL = tl;
+  const plain = spec.hook.replace(/\*/g, "");
+  const size = plain.length <= 16 ? 124 : plain.length <= 26 ? 108 : plain.length <= 38 ? 92 : 80;
+  const hook = document.getElementById("hook");
+  hook.style.fontSize = size + "px";
+  hook.innerHTML = limeFmt(spec.hook);
+  document.getElementById("sub").textContent = spec.sub || "";
+  document.getElementById("prompt").textContent = spec.prompt;
+  // Tokens to stream: words, with line breaks kept as their own tokens.
+  WORDS = [];
+  spec.answer.forEach((line, i) => {
+    if (i) WORDS.push("\n");
+    (line.match(/\S+\s*/g) || []).forEach(w => WORDS.push(w));
+  });
+  N = WORDS.filter(w => w !== "\n").length;
+  const kws = (spec.cta && spec.cta.keywords) || [];
+  document.getElementById("ctaBig").innerHTML = kws.length
+    ? `Comment ${kws.map(k => `<b>${esc(k)}</b>`).join(" ")} 👇` : "Save karo 👇";
+  document.getElementById("ctaSmall").textContent =
+    "Prompt caption mein" + (spec.cta ? ` · ${spec.cta.reward.replace(/\*/g, "")} DM mein free` : "");
+  return document.fonts.ready;
+};
+
+function answerHTML(shown, cursor) {
+  // Rebuild the visible part line by line so **bold** pairs close properly.
+  const lines = [""]; let count = 0;
+  for (const w of WORDS) {
+    if (w === "\n") { lines.push(""); continue; }
+    if (count >= shown) break;
+    lines[lines.length - 1] += w; count++;
+  }
+  const close = s => (s.match(/\*\*/g) || []).length % 2 ? s + "**" : s;
+  return lines.map((l, i) => `<p>${ansFmt(close(l))}${cursor && i === lines.length - 1 ? '<span class="cursor"></span>' : ""}</p>`).join("");
+}
+
+window.seek = t => {
+  document.querySelector(".spot").style.transform = `translate(${Math.sin(t * .5) * 60}px, ${Math.cos(t * .4) * 70}px)`;
+  // Slow push-in on the chat window keeps the frame alive.
+  const chat = document.getElementById("chat");
+  chat.style.transform = `scale(${1 + 0.025 * (t / TL.total)})`;
+
+  const ans = document.getElementById("answer");
+  if (t < TL.typeStart) {
+    ans.innerHTML = '<div class="dots">' + [0, 1, 2].map(i =>
+      `<span style="opacity:${.35 + .65 * Math.abs(Math.sin(t * 6 - i * .7))}"></span>`).join("") + "</div>";
+  } else {
+    const k = prog(t, TL.typeStart, TL.typeEnd - TL.typeStart);
+    const shown = Math.round(k * N);
+    const blink = k < 1 || Math.floor(t * 2.5) % 2 === 0;
+    ans.innerHTML = answerHTML(shown, blink);
+  }
+  // Keep the newest line in view, scrolling smoothly as the answer grows.
+  const body = document.getElementById("body"), inner = document.getElementById("inner");
+  // When the CTA card comes up it covers the lower chat, so lift the text above it.
+  const c = easeOut(prog(t, TL.ctaStart, 0.45));
+  const overflow = Math.max(0, inner.scrollHeight - (body.clientHeight - 74 - 250 * c));
+  inner.style.transform = `translateY(${-overflow}px)`;
+
+  const cta = document.getElementById("cta");
+  cta.style.opacity = c;
+  cta.style.transform = `translateY(${(1 - c) * 120}px) scale(${0.94 + 0.06 * c})`;
+};
+</script></body></html>

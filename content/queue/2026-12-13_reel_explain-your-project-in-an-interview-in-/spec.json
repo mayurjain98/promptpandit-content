@@ -1,42 +1,23 @@
 {
-  "style": "comparison",
-  "title": "Project *explain*",
-  "galat": "So first we thought of an idea, then we had a meeting, then...",
-  "sahi": "Problem: [ ]. My role: [ ]. Tech: [ ]. Result: [ ].",
-  "verdict": "4 parts. *2 minutes.*",
+  "style": "chat_demo",
+  "hook": "Explain your project in *4 lines*",
+  "sub": "Interview mein ye format use karo",
+  "prompt": "Interviewer asked me to explain my project: a college canteen ordering app in Java and MySQL. Give me a 4-line answer: problem, what I built, my role, result. Simple English.",
+  "answer": [
+    "**Problem:** Students waited in long canteen queues during short lunch breaks.",
+    "",
+    "**What I built:** A Java app with a MySQL database where students order food before reaching the canteen.",
+    "",
+    "**My role:** I designed the database and wrote the order-tracking module.",
+    "",
+    "**Result:** ==[Add one real result, e.g. how many students used it]=="
+  ],
   "cta": {
     "keywords": [
       "PLACEMENT"
     ],
     "reward": "*Placement* AI prompt pack"
   },
-  "scenes": [
-    {
-      "voice": "Stop explaining your project like a story.",
-      "voice_tts": "स्टॉप एक्सप्लेनिंग योर प्रोजेक्ट लाइक अ स्टोरी।",
-      "reveal": "title"
-    },
-    {
-      "voice": "Pehle idea aaya, phir meeting hui. Interviewer bore ho gaya.",
-      "voice_tts": "पहले आइडिया आया, फिर मीटिंग हुई। इंटरव्यूअर बोर हो गया।",
-      "reveal": "galat"
-    },
-    {
-      "voice": "Sahi: problem, aapka role, tech, aur result.",
-      "voice_tts": "सही: प्रॉब्लम, आपका रोल, टेक, और रिज़ल्ट।",
-      "reveal": "sahi"
-    },
-    {
-      "voice": "AI ko details do, aur 2 minute ka version maango.",
-      "voice_tts": "एआई को डिटेल्स दो, और टू मिनट का वर्ज़न मांगो।",
-      "reveal": "verdict"
-    },
-    {
-      "voice": "Comment karo PLACEMENT, project prompt DM mein.",
-      "voice_tts": "कमेंट करो प्लेसमेंट, प्रोजेक्ट प्रॉम्प्ट डी एम में।",
-      "reveal": "verdict"
-    }
-  ],
   "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
-  "series": "Galat vs Sahi Prompt"
+  "series": "Prompt of the Day"
 }

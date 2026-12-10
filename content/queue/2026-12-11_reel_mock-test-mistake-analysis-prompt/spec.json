@@ -1,39 +1,26 @@
 {
-  "style": "kinetic",
+  "style": "chat_demo",
+  "hook": "Your *mock mistakes*, sorted in 5 seconds",
+  "sub": "SSC mock ke baad ye prompt",
+  "prompt": "I got these wrong in my SSC CGL mock: 4 percentage, 3 time and work, 2 idioms, 3 polity. Group my mistakes and make a 3-day fix plan, 1 hour a day.",
+  "answer": [
+    "**Your weak areas:**",
+    "1. Quant: Percentage (4) + Time & Work (3) = ==7 mistakes==",
+    "2. Polity: 3 mistakes",
+    "3. English: Idioms, 2 mistakes",
+    "",
+    "**Day 1:** Percentage basics + 20 practice questions",
+    "**Day 2:** Time & Work, 15 questions + 10 min polity revision",
+    "**Day 3:** 30 idioms + 1 sectional test on your weakest topic",
+    "",
+    "Tell me your Day 1 score and I'll adjust Day 2."
+  ],
   "cta": {
     "keywords": [
       "SSC"
     ],
     "reward": "*SSC* AI prompt pack"
   },
-  "scenes": [
-    {
-      "voice": "Stop just checking your score. Mistakes ko group karo.",
-      "voice_tts": "स्टॉप जस्ट चेकिंग योर स्कोर। मिस्टेक्स को ग्रुप करो।",
-      "text": "Score nahi, *mistakes*"
-    },
-    {
-      "voice": "Mock ke baad, saare galat questions copy karke AI ko do.",
-      "voice_tts": "मॉक के बाद, सारे ग़लत क्वेश्चन्स कॉपी करके एआई को दो।",
-      "text": "Galat questions *paste*"
-    },
-    {
-      "voice": "Likho: group my mistakes, concept, calculation, or silly.",
-      "voice_tts": "लिखो: ग्रुप माई मिस्टेक्स, कॉन्सेप्ट, कैलकुलेशन, ऑर सिली।",
-      "kicker": "Copy this",
-      "text": "\"Group my mistakes: *concept, calculation, silly*.\""
-    },
-    {
-      "voice": "Phir maango: 3 din ka fix plan.",
-      "voice_tts": "फिर मांगो: तीन दिन का फ़िक्स प्लान।",
-      "text": "*3-day* fix plan"
-    },
-    {
-      "voice": "Comment karo SSC, aur mistakes kam karo.",
-      "voice_tts": "कमेंट करो एस एस सी, और मिस्टेक्स कम करो।",
-      "text": "Comment *SSC*"
-    }
-  ],
   "id": "2026-12-11_reel_mock-test-mistake-analysis-prompt",
   "series": "Prompt of the Day"
 }

@@ -3,8 +3,8 @@
   "type": "reel",
   "series": "Prompt of the Day",
   "topic": "Mock test mistake analysis prompt",
-  "hook": "Stop just checking your score. Mistakes ko group karo.",
-  "caption": "Comment SSC karo, SSC AI prompt pack DM mein free milega.\n\nMock test analysis mein score se zyada important hai ki galtiyan kis type ki hain: concept, calculation ya silly mistake.\n\nAI ko apni galat questions do, woh group karke 3 din ka fix plan dega. SSC preparation aur bank exams dono mein kaam aata hai.\n\n#mocktest #sscpreparation #bankexam #examprep",
+  "hook": "Your *mock mistakes*, sorted in 5 seconds",
+  "caption": "Comment SSC karo, SSC AI prompt pack DM mein free milega.\n\nMock test analysis score se nahi, mistakes se hota hai. Galat questions ko topic-wise group karo aur AI se 3 din ka fix plan lo.\n\nSSC preparation aur bank exams dono mein kaam aata hai. Apne mock ke real numbers daalo.\n\nPrompt (copy karo):\nI got these wrong in my SSC CGL mock: 4 percentage, 3 time and work, 2 idioms, 3 polity. Group my mistakes and make a 3-day fix plan, 1 hour a day.\n\n#mocktest #sscpreparation #bankexam #examprep",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -14,9 +14,8 @@
   "publish_at_ist": "2026-12-11T19:30:00+05:30",
   "publish_at_utc": "2026-12-11T14:00:00+00:00",
   "qa_passed": true,
-  "hook_formula": "#2 Negative Command",
+  "hook_formula": "#24 The Reveal",
   "keyword": "SSC",
-  "hook_score": 87.0,
-  "spoken_s": 12.0,
-  "caption_verdict": "REVIEW"
+  "hook_score": 77.8,
+  "caption_verdict": "READY"
 }

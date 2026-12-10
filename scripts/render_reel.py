@@ -10,7 +10,7 @@ Pipeline
 
 Captions are drawn inside the HTML frames, so they are burned in.
 
-Styles (templates/reel/): kinetic | comparison | tool_demo
+Styles (templates/reel/): kinetic | comparison | tool_demo | chat_demo (no voice, ~8 s)
 Each style has <style>.json with render settings (fps, music volume...).
 
 Usage:
@@ -155,6 +155,52 @@ def pick_music(seed: str):
     return random.Random(seed).choice(tracks) if tracks else None
 
 
+def render_frames(html: Path, spec: dict, tl: dict, out: Path, crf: int = 19):
+    """Open the template, call window.seek(t) per frame, pipe screenshots to FFmpeg."""
+    n_frames = int(round(tl["total"] * tl["fps"]))
+    ff = subprocess.Popen([
+        "ffmpeg", "-y", "-v", "error",
+        "-f", "image2pipe", "-framerate", str(tl["fps"]), "-c:v", "mjpeg", "-i", "-",
+        "-c:v", "libx264", "-preset", "slow" if crf < 19 else "medium", "-crf", str(crf), "-profile:v", "high",
+        # JPEG frames are full-range; convert to standard TV-range yuv420p for Instagram.
+        "-vf", "scale=in_range=full:out_range=tv,format=yuv420p", "-color_range", "tv",
+        "-r", str(tl["fps"]), str(out)], stdin=subprocess.PIPE)
+    with sync_playwright() as p:
+        b = p.chromium.launch(args=["--allow-file-access-from-files"])
+        page = b.new_page(viewport={"width": W, "height": H})
+        page.goto(html.as_uri())
+        page.evaluate("([s, t]) => window.setup(s, t)", [spec, tl])
+        for f in range(n_frames):
+            page.evaluate(f"window.seek({f / tl['fps']:.4f})")
+            ff.stdin.write(grab(page))
+            if f % (tl["fps"] * 5) == 0:
+                print(f"  frames {f}/{n_frames}", end="\r", flush=True)
+        b.close()
+    ff.stdin.close()
+    if ff.wait() != 0:
+        sys.exit("FFmpeg video encode failed")
+
+
+def render_no_voice(spec: dict, cfg: dict, html: Path, out_mp4: Path):
+    """Short styles with music only (chat_demo): fixed timeline from <style>.json."""
+    tl = {"fps": cfg["fps"], "total": cfg["total"], "typeStart": cfg["type_start"],
+          "typeEnd": cfg["type_end"], "ctaStart": cfg["cta_start"]}
+    tracks = sorted((AUDIO_DIR / cfg["music_dir"]).glob("*.m4a"))
+    music = random.Random(spec.get("id", "x")).choice(tracks)
+    with tempfile.TemporaryDirectory() as tmp:
+        silent = Path(tmp) / "video.mp4"
+        render_frames(html, spec, tl, silent, cfg.get("crf", 19))
+        # Music loudness-normalised to Instagram's playback level. No fade:
+        # the loop is bar-aligned, so the end runs straight back into the start.
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(silent), "-stream_loop", "-1", "-i", str(music),
+                        "-filter_complex", f"[1:a]aresample=44100,loudnorm=I={cfg['music_lufs']}:TP=-1.5:LRA=7,"
+                                           f"aresample=44100,alimiter=limit=0.95[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+                        "-t", str(tl["total"]), "-movflags", "+faststart", str(out_mp4)], check=True)
+    print(f"  done: {out_mp4}  ({tl['total']:.1f}s, no voice, music: {music.name})")
+    return tl
+
+
 def render(spec: dict, out_mp4: Path, lufs: float = None):
     style = spec["style"]
     cfg = json.loads((REEL_DIR / f"{style}.json").read_text())
@@ -162,6 +208,8 @@ def render(spec: dict, out_mp4: Path, lufs: float = None):
         cfg["voice_lufs"] = lufs
     html = REEL_DIR / f"{style}.html"
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
+    if cfg.get("no_voice"):
+        return render_no_voice(spec, cfg, html, out_mp4)
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -188,28 +236,7 @@ def render(spec: dict, out_mp4: Path, lufs: float = None):
 
         # 3 + 4. Frames -> FFmpeg (video only, encoded on the fly)
         silent = tmp / "video.mp4"
-        n_frames = int(round(tl["total"] * tl["fps"]))
-        ff = subprocess.Popen([
-            "ffmpeg", "-y", "-v", "error",
-            "-f", "image2pipe", "-framerate", str(tl["fps"]), "-c:v", "mjpeg", "-i", "-",
-            "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high",
-            # JPEG frames are full-range; convert to standard TV-range yuv420p for Instagram.
-            "-vf", "scale=in_range=full:out_range=tv,format=yuv420p", "-color_range", "tv",
-            "-r", str(tl["fps"]), str(silent)], stdin=subprocess.PIPE)
-        with sync_playwright() as p:
-            b = p.chromium.launch(args=["--allow-file-access-from-files"])
-            page = b.new_page(viewport={"width": W, "height": H})
-            page.goto(html.as_uri())
-            page.evaluate("([s, t]) => window.setup(s, t)", [spec, tl])
-            for f in range(n_frames):
-                page.evaluate(f"window.seek({f / tl['fps']:.4f})")
-                ff.stdin.write(grab(page))
-                if f % (tl["fps"] * 5) == 0:
-                    print(f"  frames {f}/{n_frames}", end="\r", flush=True)
-            b.close()
-        ff.stdin.close()
-        if ff.wait() != 0:
-            sys.exit("FFmpeg video encode failed")
+        render_frames(html, spec, tl, silent, cfg.get("crf", 19))
 
         # 5. Mux: loud, punchy voice + low music bed, fade music at the end.
         #    Voice: compressor (evens out quiet syllables) then loudness-normalised

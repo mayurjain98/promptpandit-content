@@ -1,39 +1,25 @@
 {
-  "style": "kinetic",
+  "style": "chat_demo",
+  "hook": "Stop hunting for *RC passages*. Ask AI",
+  "sub": "CAT VARC · roz ek naya passage",
+  "prompt": "Write a 100-word CAT-style reading comprehension passage on behavioural economics, then 1 MCQ on the main idea. Don't show the answer yet.",
+  "answer": [
+    "**Passage:** Classical economics assumed people act rationally, weighing costs and benefits before every choice. Behavioural economists questioned this. People often prefer a smaller reward today over a larger one tomorrow, and the way a choice is framed can change the decision even when the facts stay the same. These patterns are not random; they are predictable. So policies can be designed around how people actually behave.",
+    "",
+    "==Q.== The main idea of the passage is that:",
+    "A) People always act irrationally",
+    "B) Human choices have predictable biases that policy can use",
+    "C) Classical economics is useless",
+    "D) Framing never affects decisions",
+    "",
+    "Reply with A, B, C or D."
+  ],
   "cta": {
     "keywords": [
       "CAT"
     ],
     "reward": "*CAT* AI prompt pack"
   },
-  "scenes": [
-    {
-      "voice": "Stop searching RC passages. AI 1 minute mein dega.",
-      "voice_tts": "स्टॉप सर्चिंग आर सी पैसेजेस। एआई वन मिनट में देगा।",
-      "text": "RC passage *instantly*"
-    },
-    {
-      "voice": "Likho: give me a 400 word passage on economics, CAT level.",
-      "voice_tts": "लिखो: गिव मी अ फ़ोर हंड्रेड वर्ड पैसेज ऑन इकोनॉमिक्स, कैट लेवल।",
-      "kicker": "Copy this",
-      "text": "\"*400-word* passage. CAT level.\""
-    },
-    {
-      "voice": "Saath mein 4 questions, answers chhupa ke.",
-      "voice_tts": "साथ में फ़ोर क्वेश्चन्स, आंसर्स छुपा के।",
-      "text": "4 questions, *answers hidden*"
-    },
-    {
-      "voice": "Galat hua? Poochho, ye option kyun galat hai.",
-      "voice_tts": "ग़लत हुआ? पूछो, ये ऑप्शन क्यों ग़लत है।",
-      "text": "Poochho: *kyun galat?*"
-    },
-    {
-      "voice": "Comment karo CAT, poora pack DM mein.",
-      "voice_tts": "कमेंट करो कैट, पूरा पैक डी एम में।",
-      "text": "Comment *CAT*"
-    }
-  ],
   "id": "2026-12-12_reel_cat-reading-comprehension-practice-passa",
   "series": "Prompt of the Day"
 }

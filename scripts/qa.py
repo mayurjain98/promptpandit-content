@@ -1,7 +1,7 @@
 """Technical QA for rendered assets. Exits non-zero if anything fails.
 
 Reel checks (Instagram Reels API limits + our own rules):
-  1080x1920, H.264 + AAC, 3-90 s (target 12-45 s), audio present and
+  1080x1920, H.264 + AAC, 3-90 s (target 6-45 s: 6-8 s chat demos, 12-45 s voiced), audio present and
   audible, 23-60 fps, file under 100 MB.
 Carousel checks:
   2-10 slides, each a 1080x1350 JPEG under 8 MB.
@@ -57,7 +57,7 @@ def check_reel(path: Path):
         ("audio audible", vol > -35, f"mean {vol:.1f} dB"),
         ("loudness -17..-10 LUFS", a and -17 <= (lufs := loudness_lufs(path)) <= -10, f"{lufs:.1f} LUFS" if a else "-"),
         ("duration 3-90 s", 3 <= dur <= 90, f"{dur:.1f}s"),
-        ("duration target 12-45 s", 12 <= dur <= 45, f"{dur:.1f}s"),
+        ("duration target 6-45 s", 6 <= dur <= 45, f"{dur:.1f}s"),
         ("fps 23-60", 23 <= fps <= 60, f"{fps:g}"),
         ("size < 100 MB", size_mb < 100, f"{size_mb:.1f} MB"),
     ]

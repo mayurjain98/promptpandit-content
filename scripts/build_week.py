@@ -82,13 +82,13 @@ def quality(it: dict) -> tuple:
     """(errors, metrics) for one Reel."""
     errors, m = [], {}
     tag = f"day {it['day']} {it.get('slot', '')} reel".replace("  ", " ")
-    hs = _tool("ig-reel/hookscore.py", ["--hook", it["hook"]])
+    hs = _tool("ig-reel/hookscore.py", ["--hook", it["hook"].replace("*", "")])
     if hs:
         m["hook_score"] = hs["score"]
         if hs["score"] < 50:
             errors.append(f"{tag}: hook scores {hs['score']} (<50, weakest {hs['weakest']}): {it['hook']}")
-    script = "\n".join(sc["voice"] for sc in it["spec"]["scenes"])
-    bt = _tool("ig-reel/beats.py", ["-", "--wpm", str(WPM)], script)
+    script = "\n".join(sc["voice"] for sc in it["spec"].get("scenes", []))
+    bt = _tool("ig-reel/beats.py", ["-", "--wpm", str(WPM)], script) if script else None
     if bt:
         m["spoken_s"] = bt["total_seconds"]
         if bt["beats"] and bt["beats"][0]["dur"] > 3.0:
@@ -120,7 +120,10 @@ def quality(it: dict) -> tuple:
 def validate(plan: dict) -> list:
     errors = []
     items = plan["items"]
-    history = {norm(h["topic"]) for h in json.loads(HISTORY.read_text())}
+    week0 = date.fromisoformat(plan["week_start"])
+    def this_week(h):   # this plan's own items, e.g. when a week is rebuilt in a new style
+        return "planned_for" in h and 0 <= (date.fromisoformat(h["planned_for"][:10]) - week0).days < 7
+    history = {norm(h["topic"]) for h in json.loads(HISTORY.read_text()) if not this_week(h)}
     if plan.get("format") == "reels_only":   # 2 Reels a day: midday + evening
         for slot in ("midday", "evening"):
             days = sorted(i["day"] for i in items if i["type"] == "reel" and i.get("slot") == slot)
@@ -158,15 +161,31 @@ def validate(plan: dict) -> list:
             if not 7 <= n <= 9:
                 errors.append(f"{tag}: needs 7-9 slides incl. CTA, has {n}")
         else:
-            if spec["style"] not in ("kinetic", "comparison", "tool_demo"):
+            if spec["style"] not in ("kinetic", "comparison", "tool_demo", "chat_demo"):
                 errors.append(f"{tag}: unknown reel style {spec['style']}")
-            words = sum(len(s["voice"].split()) for s in spec["scenes"])
-            if not 40 <= words <= 70:   # ~15-22 s at our voice speed, incl. the CTA line
-                errors.append(f"{tag}: script has {words} words, aim for 40-70")
-            if not spec.get("cta"):
-                errors.append(f"{tag}: every Reel needs a keyword cta")
-            elif not re.search("|".join(spec["cta"]["keywords"]), spec["scenes"][-1]["voice"], re.I):
-                errors.append(f"{tag}: last scene's voice must say the comment keyword")
+            if spec["style"] == "chat_demo":
+                # 8 s, no voice: the hook is on screen, the answer streams in ~4.6 s.
+                if spec.get("hook") != it["hook"]:
+                    errors.append(f"{tag}: spec.hook must equal the item's hook")
+                if len(spec["hook"].replace("*", "")) > 42:
+                    errors.append(f"{tag}: hook over 42 characters; it must read in one glance")
+                if not spec.get("prompt") or len(spec["prompt"]) > 260:
+                    errors.append(f"{tag}: prompt missing or over 260 characters")
+                words = sum(len(l.split()) for l in spec.get("answer", []))
+                if not 30 <= words <= 120:
+                    errors.append(f"{tag}: answer has {words} words, aim for 30-120")
+                if "?" in spec.get("prompt", ""):
+                    errors.append(f"{tag}: prompt goes in the caption, so no '?' in it")
+                if not spec.get("cta"):
+                    errors.append(f"{tag}: every Reel needs a keyword cta")
+            else:
+                words = sum(len(s["voice"].split()) for s in spec["scenes"])
+                if not 40 <= words <= 70:   # ~15-22 s at our voice speed, incl. the CTA line
+                    errors.append(f"{tag}: script has {words} words, aim for 40-70")
+                if not spec.get("cta"):
+                    errors.append(f"{tag}: every Reel needs a keyword cta")
+                elif not re.search("|".join(spec["cta"]["keywords"]), spec["scenes"][-1]["voice"], re.I):
+                    errors.append(f"{tag}: last scene's voice must say the comment keyword")
             if not it.get("search_terms"):
                 errors.append(f"{tag}: add 2-3 search_terms (phrases students type into search)")
             q_err, _ = quality(it)
@@ -187,6 +206,8 @@ def full_caption(it: dict) -> str:
         parts = [it["caption"].strip()]
         if CTA.lower() not in it["caption"].lower():
             parts.append(CTA)
+    if it["spec"].get("prompt"):
+        parts.append("Prompt (copy karo):\n" + it["spec"]["prompt"])
     if it["series"] == "Pandit ji ka Tool":
         hosts = sorted({re.sub(r"^www\.", "", s.split("/")[2]) for s in it["sources"]})
         parts.append("Source: " + ", ".join(hosts) + " (official site)")

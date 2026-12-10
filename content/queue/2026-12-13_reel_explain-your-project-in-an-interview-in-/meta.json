@@ -1,10 +1,10 @@
 {
   "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
   "type": "reel",
-  "series": "Galat vs Sahi Prompt",
+  "series": "Prompt of the Day",
   "topic": "Explain your project in an interview in two minutes",
-  "hook": "Stop explaining your project like a story.",
-  "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nProject explanation in interview ka simple structure: problem, aapka role, tech, aur result.\n\nInterview tips for freshers: 2 minute se zyada mat bolo, aur AI se 5 follow-up questions ki practice karo.\n\n#interviewtips #freshers #placementprep #techinterview",
+  "hook": "Explain your project in *4 lines*",
+  "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nProject explanation in interview: problem, kya banaya, aapka role, result. Bas 4 lines.\n\nInterview tips for freshers: result wali line mein sirf apna real result likho, kuch bhi badha chadha ke nahi.\n\nPrompt (copy karo):\nInterviewer asked me to explain my project: a college canteen ordering app in Java and MySQL. Give me a 4-line answer: problem, what I built, my role, result. Simple English.\n\n#interviewtips #freshers #placementprep #techinterview",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -14,9 +14,8 @@
   "publish_at_ist": "2026-12-13T13:00:00+05:30",
   "publish_at_utc": "2026-12-13T07:30:00+00:00",
   "qa_passed": true,
-  "hook_formula": "#2 Negative Command",
+  "hook_formula": "#18 Cold Open Demo",
   "keyword": "PLACEMENT",
-  "hook_score": 52.2,
-  "spoken_s": 11.71,
+  "hook_score": 51.8,
   "caption_verdict": "READY"
 }

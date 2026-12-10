@@ -3,8 +3,8 @@
   "type": "reel",
   "series": "Prompt of the Day",
   "topic": "UPSC mains answer writing feedback with AI",
-  "hook": "Nobody tells you: AI aapka mains answer check karega.",
-  "caption": "Comment UPSC karo, UPSC AI prompt pack DM mein free milega.\n\nUPSC answer writing ki practice ke liye feedback chahiye. AI ko question, word limit aur apna answer do.\n\nStructure, examples aur missing dimensions par feedback maango. UPSC mains ke facts hamesha NCERT aur standard books se verify karo.\n\n#upsc #upscmains #answerwriting #upscpreparation",
+  "hook": "Nobody checks your *mains answer*. AI will",
+  "caption": "Comment UPSC karo, UPSC AI prompt pack DM mein free milega.\n\nUPSC answer writing ke baad AI se examiner jaisa feedback lo: marks, strengths aur fixes. Apna answer [paste] ki jagah daalo.\n\nUPSC mains ke facts hamesha standard books aur official sources se verify karo. AI ke marks sirf practice ke liye hain.\n\nPrompt (copy karo):\nCheck my UPSC GS2 answer like an examiner. Question: Role of the Finance Commission. My answer: [paste]. Give marks out of 10, 2 strengths and 3 fixes.\n\n#upsc #upscmains #answerwriting #upscpreparation",
   "sources": [
     "https://gemini.google.com/",
     "https://upsc.gov.in/"
@@ -18,6 +18,5 @@
   "hook_formula": "#3 Nobody Tells You",
   "keyword": "UPSC",
   "hook_score": 52.2,
-  "spoken_s": 12.57,
   "caption_verdict": "REVIEW"
 }

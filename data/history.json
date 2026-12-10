@@ -196,10 +196,10 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "Daily seating arrangement puzzle practice with AI",
-    "hook": "Nobody tells you: AI roz naya seating puzzle dega.",
-    "style": "kinetic",
-    "hook_formula": "#3 Nobody Tells You",
-    "hook_score": 52.2,
+    "hook": "Stop buying puzzle books. *Ask AI*",
+    "style": "chat_demo",
+    "hook_formula": "#2 Negative Command",
+    "hook_score": 80.2,
     "planned_for": "2026-12-11T13:00:00+05:30"
   },
   {
@@ -207,10 +207,10 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "Mock test mistake analysis prompt",
-    "hook": "Stop just checking your score. Mistakes ko group karo.",
-    "style": "kinetic",
-    "hook_formula": "#2 Negative Command",
-    "hook_score": 87.0,
+    "hook": "Your *mock mistakes*, sorted in 5 seconds",
+    "style": "chat_demo",
+    "hook_formula": "#24 The Reveal",
+    "hook_score": 77.8,
     "planned_for": "2026-12-11T19:30:00+05:30"
   },
   {
@@ -218,8 +218,8 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "CAT reading comprehension practice passage with AI",
-    "hook": "Stop searching RC passages. AI 1 minute mein dega.",
-    "style": "kinetic",
+    "hook": "Stop hunting for *RC passages*. Ask AI",
+    "style": "chat_demo",
     "hook_formula": "#2 Negative Command",
     "hook_score": 80.2,
     "planned_for": "2026-12-12T13:00:00+05:30"
@@ -229,8 +229,8 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "UPSC mains answer writing feedback with AI",
-    "hook": "Nobody tells you: AI aapka mains answer check karega.",
-    "style": "kinetic",
+    "hook": "Nobody checks your *mains answer*. AI will",
+    "style": "chat_demo",
     "hook_formula": "#3 Nobody Tells You",
     "hook_score": 52.2,
     "planned_for": "2026-12-12T19:30:00+05:30"
@@ -238,12 +238,12 @@
   {
     "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
     "type": "reel",
-    "series": "Galat vs Sahi Prompt",
+    "series": "Prompt of the Day",
     "topic": "Explain your project in an interview in two minutes",
-    "hook": "Stop explaining your project like a story.",
-    "style": "comparison",
-    "hook_formula": "#2 Negative Command",
-    "hook_score": 52.2,
+    "hook": "Explain your project in *4 lines*",
+    "style": "chat_demo",
+    "hook_formula": "#18 Cold Open Demo",
+    "hook_score": 51.8,
     "planned_for": "2026-12-13T13:00:00+05:30"
   },
   {
@@ -251,10 +251,10 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "Daily vocabulary quiz for competitive exam English",
-    "hook": "Stop memorising word lists. AI se vocab quiz lo.",
-    "style": "kinetic",
+    "hook": "Stop memorising word lists. *Take a quiz*",
+    "style": "chat_demo",
     "hook_formula": "#2 Negative Command",
-    "hook_score": 51.0,
+    "hook_score": 80.2,
     "planned_for": "2026-12-13T19:30:00+05:30"
   },
   {
@@ -262,10 +262,10 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "30-second campus placement self introduction",
-    "hook": "Stop giving 3 minute intros. 30 second kaafi hain.",
-    "style": "kinetic",
-    "hook_formula": "#2 Negative Command",
-    "hook_score": 83.2,
+    "hook": "Your *30-second* placement intro, ready",
+    "style": "chat_demo",
+    "hook_formula": "#24 The Reveal",
+    "hook_score": 51.8,
     "planned_for": "2026-12-14T13:00:00+05:30"
   },
   {
@@ -273,10 +273,10 @@
     "type": "reel",
     "series": "Prompt of the Day",
     "topic": "Research the company before an interview in ten minutes",
-    "hook": "Nobody tells you: interviewer company ke baare mein poochega.",
-    "style": "kinetic",
+    "hook": "Nobody tells you to *research the company*",
+    "style": "chat_demo",
     "hook_formula": "#3 Nobody Tells You",
-    "hook_score": 50.8,
+    "hook_score": 52.2,
     "planned_for": "2026-12-14T19:30:00+05:30"
   }
 ]

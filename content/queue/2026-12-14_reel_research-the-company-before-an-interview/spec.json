@@ -1,39 +1,25 @@
 {
-  "style": "kinetic",
+  "style": "chat_demo",
+  "hook": "Nobody tells you to *research the company*",
+  "sub": "10 minute · 1 prompt",
+  "prompt": "I have an interview at [Company] for a Software Trainee role. Make a 10-minute research checklist: what to read on their website, and 3 smart questions I can ask the interviewer.",
+  "answer": [
+    "**10-minute checklist**",
+    "1. About page: what they sell and who their customers are (3 min)",
+    "2. Careers page: skills listed for this role (3 min)",
+    "3. News or blog: one recent project or launch (4 min)",
+    "",
+    "**3 questions to ask**",
+    "1. What does a typical first month look like for a trainee?",
+    "2. Which skills should I build before joining?",
+    "3. How is performance reviewed in this team?"
+  ],
   "cta": {
     "keywords": [
       "PLACEMENT"
     ],
     "reward": "*Placement* AI prompt pack"
   },
-  "scenes": [
-    {
-      "voice": "Nobody tells you: interviewer company ke baare mein poochega.",
-      "voice_tts": "नोबडी टेल्स यू: इंटरव्यूअर कंपनी के बारे में पूछेगा।",
-      "text": "Company ke baare mein *poochega*"
-    },
-    {
-      "voice": "10 minute ka research, AI ke saath.",
-      "voice_tts": "टेन मिनट का रिसर्च, एआई के साथ।",
-      "text": "*10-minute* research"
-    },
-    {
-      "voice": "Likho: what should I research about this company?",
-      "voice_tts": "लिखो: व्हाट शुड आई रिसर्च अबाउट दिस कंपनी?",
-      "kicker": "Copy this",
-      "text": "\"What should I *research* about [company]?\""
-    },
-    {
-      "voice": "Aur: give me 3 smart questions to ask at the end.",
-      "voice_tts": "और: गिव मी थ्री स्मार्ट क्वेश्चन्स टू आस्क एट द एंड।",
-      "text": "+ *3 smart questions*"
-    },
-    {
-      "voice": "Comment karo PLACEMENT, poora pack DM mein.",
-      "voice_tts": "कमेंट करो प्लेसमेंट, पूरा पैक डी एम में।",
-      "text": "Comment *PLACEMENT*"
-    }
-  ],
   "id": "2026-12-14_reel_research-the-company-before-an-interview",
   "series": "Prompt of the Day"
 }

@@ -3,8 +3,8 @@
   "type": "reel",
   "series": "Prompt of the Day",
   "topic": "Daily seating arrangement puzzle practice with AI",
-  "hook": "Nobody tells you: AI roz naya seating puzzle dega.",
-  "caption": "Comment BANK karo, Bank exam AI prompt pack DM mein free milega.\n\nBank exam preparation mein puzzles ki daily practice zaroori hai. AI se roz ek naya seating arrangement puzzle maango.\n\nPehle khud solve karo, phir step-by-step solution maango. AI galti kar sakta hai, isliye har step khud check karo.\n\n#bankexam #ibpspo #reasoning #puzzles",
+  "hook": "Stop buying puzzle books. *Ask AI*",
+  "caption": "Comment BANK karo, Bank exam AI prompt pack DM mein free milega.\n\nBank exam ki seating arrangement puzzle practice ke liye roz naya puzzle chahiye. Ye prompt AI ko do, answer tab tak chhupa rahega jab tak aap reply na karo.\n\nBank exam preparation mein reasoning roz practice se strong hoti hai. AI galti kar sakta hai, solution khud check karo.\n\nPrompt (copy karo):\nGive me 1 seating arrangement puzzle, SBI PO level. 5 people in a row. Don't show the answer until I reply.\n\n#bankexam #ibpspo #reasoning #puzzles",
   "sources": [
     "https://gemini.google.com/"
   ],
@@ -14,9 +14,8 @@
   "publish_at_ist": "2026-12-11T13:00:00+05:30",
   "publish_at_utc": "2026-12-11T07:30:00+00:00",
   "qa_passed": true,
-  "hook_formula": "#3 Nobody Tells You",
+  "hook_formula": "#2 Negative Command",
   "keyword": "BANK",
-  "hook_score": 52.2,
-  "spoken_s": 11.43,
+  "hook_score": 80.2,
   "caption_verdict": "READY"
 }

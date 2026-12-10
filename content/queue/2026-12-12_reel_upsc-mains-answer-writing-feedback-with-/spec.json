@@ -1,39 +1,26 @@
 {
-  "style": "kinetic",
+  "style": "chat_demo",
+  "hook": "Nobody checks your *mains answer*. AI will",
+  "sub": "Examiner jaisa feedback · marks + fixes",
+  "prompt": "Check my UPSC GS2 answer like an examiner. Question: Role of the Finance Commission. My answer: [paste]. Give marks out of 10, 2 strengths and 3 fixes.",
+  "answer": [
+    "**Score: 5.5 / 10**",
+    "",
+    "**Strengths**",
+    "1. Correct article: you mentioned Article 280.",
+    "2. Clear 2-line introduction.",
+    "",
+    "**Fix these**",
+    "1. Add one recent example from the latest Finance Commission report.",
+    "2. Use subheadings: functions, issues, way forward.",
+    "3. End with a balanced conclusion on cooperative federalism."
+  ],
   "cta": {
     "keywords": [
       "UPSC"
     ],
     "reward": "*UPSC* AI prompt pack"
   },
-  "scenes": [
-    {
-      "voice": "Nobody tells you: AI aapka mains answer check karega.",
-      "voice_tts": "नोबडी टेल्स यू: एआई आपका मेन्स आंसर चेक करेगा।",
-      "text": "Mains answer *check*"
-    },
-    {
-      "voice": "Question, word limit, aur apna answer paste karo.",
-      "voice_tts": "क्वेश्चन, वर्ड लिमिट, और अपना आंसर पेस्ट करो।",
-      "text": "Question + *your answer*"
-    },
-    {
-      "voice": "Likho: review like a UPSC evaluator, score out of 10.",
-      "voice_tts": "लिखो: रिव्यू लाइक अ यू पी एस सी इवैल्युएटर, स्कोर आउट ऑफ़ टेन।",
-      "kicker": "Copy this",
-      "text": "\"Review like a *UPSC evaluator*. Score out of 10.\""
-    },
-    {
-      "voice": "Structure aur missing points dono milenge. Facts khud verify karo.",
-      "voice_tts": "स्ट्रक्चर और मिसिंग पॉइंट्स दोनों मिलेंगे। फ़ैक्ट्स ख़ुद वेरिफ़ाई करो।",
-      "text": "Structure + *missing points*"
-    },
-    {
-      "voice": "Comment karo UPSC, poora pack DM mein.",
-      "voice_tts": "कमेंट करो यू पी एस सी, पूरा पैक डी एम में।",
-      "text": "Comment *UPSC*"
-    }
-  ],
   "id": "2026-12-12_reel_upsc-mains-answer-writing-feedback-with-",
   "series": "Prompt of the Day"
 }
