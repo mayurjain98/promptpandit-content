@@ -58,11 +58,12 @@
       "publish_at_ist": "2026-12-10T13:00:00+05:30",
       "publish_at_utc": "2026-12-10T07:30:00+00:00",
       "files": [
-        "content/queue/2026-12-10_reel_resume-bullet-points-for-freshers-galat-/reel.mp4"
+        "content/published/2026-12-10_reel_resume-bullet-points-for-freshers-galat-/reel.mp4"
       ],
       "caption": "Comment PLACEMENT karo, Placement AI prompt pack DM mein free milega.\n\nResume for freshers mein \"worked on a project\" kuch nahi batata. Action verb, kaam aur result likho.\n\nAI se resume bullet points rewrite karao, lekin numbers sirf wahi daalo jo sach hain.\n\n#resumetips #freshers #resume #placementprep",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/DgwpDPcipk2/"
     },
     {
       "id": "2026-12-10_reel_what-is-your-weakness-interview-answer",
