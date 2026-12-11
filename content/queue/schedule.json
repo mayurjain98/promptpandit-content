@@ -84,11 +84,12 @@
       "publish_at_ist": "2026-12-11T13:00:00+05:30",
       "publish_at_utc": "2026-12-11T07:30:00+00:00",
       "files": [
-        "content/queue/2026-12-11_reel_daily-seating-arrangement-puzzle-practic/reel.mp4"
+        "content/published/2026-12-11_reel_daily-seating-arrangement-puzzle-practic/reel.mp4"
       ],
       "caption": "Comment BANK karo, Bank exam AI prompt pack DM mein free milega.\n\nBank exam ki seating arrangement puzzle practice ke liye roz naya puzzle chahiye. Ye prompt AI ko do, answer tab tak chhupa rahega jab tak aap reply na karo.\n\nBank exam preparation mein reasoning roz practice se strong hoti hai. AI galti kar sakta hai, solution khud check karo.\n\nPrompt (copy karo):\nGive me 1 seating arrangement puzzle, SBI PO level. 5 people in a row. Don't show the answer until I reply.\n\n#bankexam #ibpspo #reasoning #puzzles",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/DgzM0rAA_E2/"
     },
     {
       "id": "2026-12-11_reel_mock-test-mistake-analysis-prompt",
