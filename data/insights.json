@@ -465,6 +465,18 @@
           "ig_reels_avg_watch_time": 1637,
           "fetched_at": "2026-12-05T01:09:24.297514+00:00",
           "age_hours": 40.2
+        },
+        "7d": {
+          "reach": 78,
+          "views": 110,
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 1678,
+          "fetched_at": "2026-12-11T09:20:40.118822+00:00",
+          "age_hours": 192.4
         }
       }
     },
@@ -490,6 +502,19 @@
           "profile_visits": 0,
           "fetched_at": "2026-12-05T01:09:24.297514+00:00",
           "age_hours": 40.2
+        },
+        "7d": {
+          "reach": 1,
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "follows": 0,
+          "profile_visits": 0,
+          "fetched_at": "2026-12-11T09:20:40.118822+00:00",
+          "age_hours": 192.4
         }
       }
     },
@@ -550,7 +575,20 @@
       "topic": "30-day SSC revision plan prompt",
       "hook": "SSC aspirants, stop guessing. 30 din ka revision plan.",
       "style": "kinetic",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 95,
+          "views": 110,
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 1,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 1470,
+          "fetched_at": "2026-12-11T09:20:40.118822+00:00",
+          "age_hours": 44.8
+        }
+      }
     },
     "2026-12-09_reel_why-should-we-hire-you-answer-in-three-l": {
       "media_id": "18094180691702696",
@@ -561,7 +599,20 @@
       "topic": "Why should we hire you answer in three lines",
       "hook": "Why should we hire you? Answer sirf 3 lines.",
       "style": "kinetic",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 109,
+          "views": 130,
+          "likes": 1,
+          "comments": 0,
+          "saved": 1,
+          "shares": 2,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 2691,
+          "fetched_at": "2026-12-11T09:20:40.118822+00:00",
+          "age_hours": 42.4
+        }
+      }
     },
     "2026-12-10_reel_resume-bullet-points-for-freshers-galat-": {
       "media_id": "17920432107547573",
@@ -572,8 +623,43 @@
       "topic": "Resume bullet points for freshers galat vs sahi",
       "hook": "Freshers, resume bullet aise likho. Galat vs sahi.",
       "style": "comparison",
+      "snapshots": {
+        "24h": {
+          "reach": 106,
+          "views": 120,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 1,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 2793,
+          "fetched_at": "2026-12-11T09:20:40.118822+00:00",
+          "age_hours": 25.6
+        }
+      }
+    },
+    "2026-12-10_reel_what-is-your-weakness-interview-answer": {
+      "media_id": "18120981383081904",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/DgxU_zMh1Fy/",
+      "published_at": "2026-12-10T14:06:13.594411+00:00",
+      "series": "Galat vs Sahi Prompt",
+      "topic": "What is your weakness interview answer",
+      "hook": "Stop saying my weakness is perfectionism.",
+      "style": "comparison",
+      "snapshots": {}
+    },
+    "2026-12-11_reel_daily-seating-arrangement-puzzle-practic": {
+      "media_id": "18123921988971057",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/DgzM0rAA_E2/",
+      "published_at": "2026-12-11T07:33:14.575823+00:00",
+      "series": "Prompt of the Day",
+      "topic": "Daily seating arrangement puzzle practice with AI",
+      "hook": "Stop buying puzzle books. *Ask AI*",
+      "style": "chat_demo",
       "snapshots": {}
     }
   },
-  "updated_at": "2026-12-10T07:47:05.481660+00:00"
+  "updated_at": "2026-12-11T09:20:40.118822+00:00"
 }
