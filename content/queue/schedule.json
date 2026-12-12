@@ -124,11 +124,12 @@
       "publish_at_ist": "2026-12-12T19:30:00+05:30",
       "publish_at_utc": "2026-12-12T14:00:00+00:00",
       "files": [
-        "content/queue/2026-12-12_reel_upsc-mains-answer-writing-feedback-with-/reel.mp4"
+        "content/published/2026-12-12_reel_upsc-mains-answer-writing-feedback-with-/reel.mp4"
       ],
       "caption": "Comment UPSC karo, UPSC AI prompt pack DM mein free milega.\n\nUPSC answer writing ke baad AI se examiner jaisa feedback lo: marks, strengths aur fixes. Apna answer [paste] ki jagah daalo.\n\nUPSC mains ke facts hamesha standard books aur official sources se verify karo. AI ke marks sirf practice ke liye hain.\n\nPrompt (copy karo):\nCheck my UPSC GS2 answer like an examiner. Question: Role of the Finance Commission. My answer: [paste]. Give marks out of 10, 2 strengths and 3 fixes.\n\n#upsc #upscmains #answerwriting #upscpreparation",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/Dg3cI9syp9d/"
     },
     {
       "id": "2026-12-13_reel_explain-your-project-in-an-interview-in-",
