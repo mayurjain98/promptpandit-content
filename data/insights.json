@@ -647,7 +647,20 @@
       "topic": "What is your weakness interview answer",
       "hook": "Stop saying my weakness is perfectionism.",
       "style": "comparison",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 99,
+          "views": 114,
+          "likes": 0,
+          "comments": 0,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 3009,
+          "fetched_at": "2026-12-12T09:50:46.394737+00:00",
+          "age_hours": 43.7
+        }
+      }
     },
     "2026-12-11_reel_daily-seating-arrangement-puzzle-practic": {
       "media_id": "18123921988971057",
@@ -658,8 +671,32 @@
       "topic": "Daily seating arrangement puzzle practice with AI",
       "hook": "Stop buying puzzle books. *Ask AI*",
       "style": "chat_demo",
+      "snapshots": {
+        "24h": {
+          "reach": 17,
+          "views": 21,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 1549,
+          "fetched_at": "2026-12-12T09:50:46.394737+00:00",
+          "age_hours": 26.3
+        }
+      }
+    },
+    "2026-12-11_reel_mock-test-mistake-analysis-prompt": {
+      "media_id": "18103460795400608",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/Dg1AuCBhYXl/",
+      "published_at": "2026-12-12T00:26:00.046338+00:00",
+      "series": "Prompt of the Day",
+      "topic": "Mock test mistake analysis prompt",
+      "hook": "Your *mock mistakes*, sorted in 5 seconds",
+      "style": "chat_demo",
       "snapshots": {}
     }
   },
-  "updated_at": "2026-12-11T09:20:40.118822+00:00"
+  "updated_at": "2026-12-12T09:50:46.394737+00:00"
 }

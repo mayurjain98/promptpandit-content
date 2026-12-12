@@ -114,7 +114,8 @@
       ],
       "caption": "Comment CAT karo, CAT AI prompt pack DM mein free milega.\n\nCAT preparation ke liye roz ek naya RC passage. Reading comprehension practice ke liye ye prompt topic badal ke use karo: economics, philosophy, science.\n\nAnswer pehle khud socho, phir AI se reasoning poochho.\n\nPrompt (copy karo):\nWrite a 100-word CAT-style reading comprehension passage on behavioural economics, then 1 MCQ on the main idea. Don't show the answer yet.\n\n#cat2026 #catprep #readingcomprehension #mbaprep",
       "qa_passed": true,
-      "status": "queued"
+      "status": "queued",
+      "overdue_alerted": true
     },
     {
       "id": "2026-12-12_reel_upsc-mains-answer-writing-feedback-with-",
