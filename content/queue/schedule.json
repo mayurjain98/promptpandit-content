@@ -110,12 +110,13 @@
       "publish_at_ist": "2026-12-12T13:00:00+05:30",
       "publish_at_utc": "2026-12-12T07:30:00+00:00",
       "files": [
-        "content/queue/2026-12-12_reel_cat-reading-comprehension-practice-passa/reel.mp4"
+        "content/published/2026-12-12_reel_cat-reading-comprehension-practice-passa/reel.mp4"
       ],
       "caption": "Comment CAT karo, CAT AI prompt pack DM mein free milega.\n\nCAT preparation ke liye roz ek naya RC passage. Reading comprehension practice ke liye ye prompt topic badal ke use karo: economics, philosophy, science.\n\nAnswer pehle khud socho, phir AI se reasoning poochho.\n\nPrompt (copy karo):\nWrite a 100-word CAT-style reading comprehension passage on behavioural economics, then 1 MCQ on the main idea. Don't show the answer yet.\n\n#cat2026 #catprep #readingcomprehension #mbaprep",
       "qa_passed": true,
-      "status": "queued",
-      "overdue_alerted": true
+      "status": "published",
+      "overdue_alerted": true,
+      "permalink": "https://www.instagram.com/reel/Dg2E62mJIM1/"
     },
     {
       "id": "2026-12-12_reel_upsc-mains-answer-writing-feedback-with-",
