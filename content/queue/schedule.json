@@ -150,11 +150,12 @@
       "publish_at_ist": "2026-12-13T19:30:00+05:30",
       "publish_at_utc": "2026-12-13T14:00:00+00:00",
       "files": [
-        "content/queue/2026-12-13_reel_daily-vocabulary-quiz-for-competitive-ex/reel.mp4"
+        "content/published/2026-12-13_reel_daily-vocabulary-quiz-for-competitive-ex/reel.mp4"
       ],
       "caption": "Comment SSC karo, SSC AI prompt pack DM mein free milega.\n\nVocabulary for competitive exams word list ratne se nahi, quiz dene se yaad hoti hai.\n\nSSC English ke liye roz 5 words ka quiz lo, aur jo galat ho unhe agle din dobara poochho.\n\nPrompt (copy karo):\nGive me a 5-question vocabulary quiz for SSC CGL: synonyms and antonyms, 4 options each. Don't show the answers until I reply.\n\n#vocabulary #sscenglish #bankexam #englishvocabulary",
       "qa_passed": true,
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/Dg5_HX6Mnap/"
     },
     {
       "id": "2026-12-14_reel_30-second-campus-placement-self-introduc",
