@@ -695,8 +695,43 @@
       "topic": "Mock test mistake analysis prompt",
       "hook": "Your *mock mistakes*, sorted in 5 seconds",
       "style": "chat_demo",
+      "snapshots": {
+        "24h": {
+          "reach": 102,
+          "views": 113,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 1397,
+          "fetched_at": "2026-12-13T07:39:44.586798+00:00",
+          "age_hours": 31.2
+        }
+      }
+    },
+    "2026-12-12_reel_cat-reading-comprehension-practice-passa": {
+      "media_id": "18091799009316446",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/Dg2E62mJIM1/",
+      "published_at": "2026-12-12T10:21:42.922668+00:00",
+      "series": "Prompt of the Day",
+      "topic": "CAT reading comprehension practice passage with AI",
+      "hook": "Stop hunting for *RC passages*. Ask AI",
+      "style": "chat_demo",
+      "snapshots": {}
+    },
+    "2026-12-12_reel_upsc-mains-answer-writing-feedback-with-": {
+      "media_id": "18650364733020791",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/Dg3cI9syp9d/",
+      "published_at": "2026-12-12T23:03:47.585853+00:00",
+      "series": "Prompt of the Day",
+      "topic": "UPSC mains answer writing feedback with AI",
+      "hook": "Nobody checks your *mains answer*. AI will",
+      "style": "chat_demo",
       "snapshots": {}
     }
   },
-  "updated_at": "2026-12-12T09:50:46.394737+00:00"
+  "updated_at": "2026-12-13T07:39:44.586798+00:00"
 }
