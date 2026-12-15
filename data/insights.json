@@ -539,6 +539,18 @@
           "ig_reels_avg_watch_time": 2740,
           "fetched_at": "2026-12-10T07:47:05.481660+00:00",
           "age_hours": 48.1
+        },
+        "7d": {
+          "reach": 107,
+          "views": 126,
+          "likes": 3,
+          "comments": 1,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 2740,
+          "fetched_at": "2026-12-15T14:16:02.146497+00:00",
+          "age_hours": 174.5
         }
       }
     },
@@ -563,6 +575,18 @@
           "ig_reels_avg_watch_time": 980,
           "fetched_at": "2026-12-10T07:47:05.481660+00:00",
           "age_hours": 41.7
+        },
+        "7d": {
+          "reach": 24,
+          "views": 28,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 973,
+          "fetched_at": "2026-12-15T14:16:02.146497+00:00",
+          "age_hours": 168.2
         }
       }
     },
@@ -767,7 +791,20 @@
       "topic": "Explain your project in an interview in two minutes",
       "hook": "Explain your project in *4 lines*",
       "style": "chat_demo",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 103,
+          "views": 115,
+          "likes": 0,
+          "comments": 0,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 1324,
+          "fetched_at": "2026-12-15T14:16:02.146497+00:00",
+          "age_hours": 53.7
+        }
+      }
     },
     "2026-12-13_reel_daily-vocabulary-quiz-for-competitive-ex": {
       "media_id": "18055603736820626",
@@ -778,7 +815,20 @@
       "topic": "Daily vocabulary quiz for competitive exam English",
       "hook": "Stop memorising word lists. *Take a quiz*",
       "style": "chat_demo",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 92,
+          "views": 107,
+          "likes": 0,
+          "comments": 0,
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 2041,
+          "fetched_at": "2026-12-15T14:16:02.146497+00:00",
+          "age_hours": 39.5
+        }
+      }
     },
     "2026-12-14_reel_30-second-campus-placement-self-introduc": {
       "media_id": "17911092990600528",
@@ -789,8 +839,45 @@
       "topic": "30-second campus placement self introduction",
       "hook": "Your *30-second* placement intro, ready",
       "style": "chat_demo",
-      "snapshots": {}
+      "snapshots": {
+        "24h": {
+          "reach": 10,
+          "views": 13,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 2269,
+          "fetched_at": "2026-12-15T14:16:02.146497+00:00",
+          "age_hours": 30.4
+        }
+      }
+    },
+    "2026-12-14_reel_research-the-company-before-an-interview": {
+      "media_id": "18086445449729330",
+      "type": "reel",
+      "permalink": "https://www.instagram.com/reel/Dg7oENKhmWe/",
+      "published_at": "2026-12-14T14:05:12.741183+00:00",
+      "series": "Prompt of the Day",
+      "topic": "Research the company before an interview in ten minutes",
+      "hook": "Nobody tells you to *research the company*",
+      "style": "chat_demo",
+      "snapshots": {
+        "24h": {
+          "reach": 4,
+          "views": 4,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 889,
+          "fetched_at": "2026-12-15T14:16:02.146497+00:00",
+          "age_hours": 24.2
+        }
+      }
     }
   },
-  "updated_at": "2026-12-14T08:06:31.025159+00:00"
+  "updated_at": "2026-12-15T14:16:02.146497+00:00"
 }
