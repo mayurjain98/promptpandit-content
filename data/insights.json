@@ -611,6 +611,18 @@
           "ig_reels_avg_watch_time": 1470,
           "fetched_at": "2026-12-11T09:20:40.118822+00:00",
           "age_hours": 44.8
+        },
+        "7d": {
+          "reach": 96,
+          "views": 111,
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 1,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 1619,
+          "fetched_at": "2026-12-17T00:26:32.543517+00:00",
+          "age_hours": 179.9
         }
       }
     },
@@ -635,6 +647,18 @@
           "ig_reels_avg_watch_time": 2691,
           "fetched_at": "2026-12-11T09:20:40.118822+00:00",
           "age_hours": 42.4
+        },
+        "7d": {
+          "reach": 109,
+          "views": 130,
+          "likes": 1,
+          "comments": 0,
+          "saved": 1,
+          "shares": 2,
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 2691,
+          "fetched_at": "2026-12-17T00:26:32.543517+00:00",
+          "age_hours": 177.5
         }
       }
     },
@@ -879,5 +903,5 @@
       }
     }
   },
-  "updated_at": "2026-12-16T08:45:02.013633+00:00"
+  "updated_at": "2026-12-17T00:26:32.543517+00:00"
 }
