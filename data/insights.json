@@ -755,6 +755,18 @@
           "ig_reels_avg_watch_time": 1549,
           "fetched_at": "2026-12-12T09:50:46.394737+00:00",
           "age_hours": 26.3
+        },
+        "7d": {
+          "reach": 17,
+          "views": 21,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 1549,
+          "fetched_at": "2026-12-18T22:15:52.856549+00:00",
+          "age_hours": 182.7
         }
       }
     },
@@ -927,5 +939,5 @@
       }
     }
   },
-  "updated_at": "2026-12-17T22:21:17.382270+00:00"
+  "updated_at": "2026-12-18T22:15:52.856549+00:00"
 }
